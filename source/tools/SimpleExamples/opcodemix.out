@@ -1,0 +1,435 @@
+#
+# $static-counts
+#
+#     opcode       count-unpredicated    count-predicated
+#
+   7 ADC                          169                0
+  10 ADD                        16717                0
+  13 ADDSD                          7                0
+  14 ADDSS                         16                0
+  17 ADD_LOCK                      21                0
+  33 AND                         8699                0
+  35 ANDNPD                         1                0
+  36 ANDNPS                         1                0
+  37 ANDPD                         13                0
+  38 ANDPS                          5                0
+  39 AND_LOCK                      13                0
+  67 BSF                          248                0
+  68 BSR                           97                0
+  69 BSWAP                        217                0
+  70 BT                           105                0
+  71 BTC                            6                0
+  73 BTR                           15                0
+  75 BTS                           36                0
+  76 BTS_LOCK                       1                0
+  79 CALL_NEAR                  18558                0
+  97 CDQ                           20                0
+  98 CDQE                         557                0
+ 117 CLD                            6                0
+ 145 CMP                        30740                0
+ 164 CMPSD_XMM                      1                0
+ 169 CMPXCHG                      272                0
+ 174 CMPXCHG_LOCK                 489                0
+ 176 COMISD                        11                0
+ 177 COMISS                        17                0
+ 178 CPUID                         27                0
+ 179 CQO                           12                0
+ 209 CVTSI2SD                       4                0
+ 210 CVTSI2SS                      21                0
+ 211 CVTSS2SD                       1                0
+ 218 CVTTSS2SI                      7                0
+ 220 CWDE                           1                0
+ 223 DEC                           11                0
+ 224 DEC_LOCK                       6                0
+ 225 DIV                          175                0
+ 228 DIVSD                          4                0
+ 229 DIVSS                          5                0
+ 248 FABS                           8                0
+ 249 FADD                           7                0
+ 250 FADDP                          2                0
+ 253 FCHS                          10                0
+ 263 FCOMI                         11                0
+ 264 FCOMIP                         5                0
+ 270 FDIV                           1                0
+ 271 FDIVP                          5                0
+ 273 FDIVRP                         1                0
+ 283 FILD                          10                0
+ 287 FISTP                          2                0
+ 291 FLD                          145                0
+ 292 FLD1                           5                0
+ 293 FLDCW                          5                0
+ 294 FLDENV                         6                0
+ 300 FLDZ                          12                0
+ 301 FMUL                          12                0
+ 302 FMULP                         16                0
+ 307 FNSTCW                        13                0
+ 308 FNSTENV                        5                0
+ 309 FNSTSW                         7                0
+ 316 FSCALE                         1                0
+ 322 FSTP                         132                0
+ 325 FSUBP                          1                0
+ 326 FSUBR                          1                0
+ 327 FSUBRP                         2                0
+ 330 FUCOMI                         5                0
+ 331 FUCOMIP                       11                0
+ 334 FWAIT                          3                0
+ 335 FXAM                           7                0
+ 336 FXCH                          21                0
+ 337 FXRSTOR                        1                0
+ 339 FXSAVE                         1                0
+ 350 HLT                           16                0
+ 354 IDIV                          24                0
+ 355 IMUL                         474                0
+ 357 INC                           79                0
+ 359 INCSSPQ                        7                0
+ 360 INC_LOCK                       8                0
+ 380 JB                          1497                0
+ 381 JBE                         3917                0
+ 384 JL                           316                0
+ 385 JLE                         1657                0
+ 386 JMP                        23089                0
+ 389 JNB                         2054                0
+ 390 JNBE                        3602                0
+ 391 JNL                          191                0
+ 392 JNLE                        1383                0
+ 393 JNO                            3                0
+ 395 JNS                          322                0
+ 396 JNZ                        18986                0
+ 397 JO                            26                0
+ 398 JP                            15                0
+ 399 JRCXZ                          2                0
+ 400 JS                          1000                0
+ 401 JZ                         24309                0
+ 455 LDDQU                        572                0
+ 456 LDMXCSR                        2                0
+ 459 LEA                        27896                0
+ 460 LEAVE                          6                0
+ 462 LFENCE                        10                0
+ 479 LSL                            1                0
+ 492 MFENCE                         7                0
+ 499 MOV                       145987                0
+ 500 MOVAPD                        26                0
+ 501 MOVAPS                      5850                0
+ 502 MOVBE                          4                0
+ 503 MOVD                         104                0
+ 508 MOVDQA                      4797                0
+ 509 MOVDQU                      2893                0
+ 510 MOVHLPS                        1                0
+ 511 MOVHPD                        20                0
+ 512 MOVHPS                        63                0
+ 514 MOVLPD                       102                0
+ 516 MOVMSKPD                       6                0
+ 517 MOVMSKPS                       6                0
+ 518 MOVNTDQ                       90                0
+ 526 MOVQ                         459                0
+ 528 MOVSB                          1                0
+ 530 MOVSD_XMM                    115                0
+ 533 MOVSQ                          1                0
+ 534 MOVSS                         74                0
+ 536 MOVSX                        768                0
+ 537 MOVSXD                      2934                0
+ 539 MOVUPS                      1436                0
+ 540 MOVZX                       8469                0
+ 544 MUL                          183                0
+ 547 MULSD                         22                0
+ 548 MULSS                         24                0
+ 552 NEG                          803                0
+ 554 NOP                        25252                0
+ 563 NOT                          318                0
+ 565 OR                          5025                0
+ 566 ORPD                           4                0
+ 567 ORPS                           3                0
+ 568 OR_LOCK                       13                0
+ 580 PADDB                          4                0
+ 581 PADDD                         14                0
+ 582 PADDQ                         77                0
+ 588 PALIGNR                     1902                0
+ 589 PAND                        1285                0
+ 590 PANDN                          4                0
+ 591 PAUSE                          9                0
+ 599 PCMPEQB                     2437                0
+ 600 PCMPEQD                      212                0
+ 607 PCMPGTB                     1200                0
+ 608 PCMPGTD                        7                0
+ 611 PCMPISTRI                    213                0
+ 620 PEXTRW                        14                0
+ 653 PINSRW                         7                0
+ 659 PMAXUB                        18                0
+ 665 PMINUB                       422                0
+ 666 PMINUD                         3                0
+ 668 PMOVMSKB                    1968                0
+ 688 PMULUDQ                        6                0
+ 689 POP                        10738                0
+ 694 POPCNT                         1                0
+ 699 POR                          855                0
+ 702 PREFETCHNTA                   84                0
+ 703 PREFETCHT0                    48                0
+ 704 PREFETCHT1                    64                0
+ 711 PSHUFB                         6                0
+ 712 PSHUFD                        24                0
+ 720 PSLLDQ                       390                0
+ 721 PSLLQ                          2                0
+ 727 PSRLDQ                       554                0
+ 730 PSUBB                        609                0
+ 731 PSUBD                          8                0
+ 732 PSUBQ                          5                0
+ 735 PSUBUSB                        4                0
+ 739 PTEST                        227                0
+ 741 PUNPCKHBW                      4                0
+ 742 PUNPCKHDQ                     25                0
+ 743 PUNPCKHQDQ                     2                0
+ 744 PUNPCKHWD                      8                0
+ 745 PUNPCKLBW                     27                0
+ 746 PUNPCKLDQ                     39                0
+ 747 PUNPCKLQDQ                   221                0
+ 748 PUNPCKLWD                     17                0
+ 749 PUSH                        9428                0
+ 759 PXOR                        1247                0
+ 768 RDPID                          1                0
+ 769 RDPKRU                         2                0
+ 776 RDTSC                         28                0
+ 777 RDTSCP                        12                0
+ 822 RET_NEAR                    6842                0
+ 825 ROL                          401                0
+ 826 ROR                          370                0
+ 835 RSTORSSP                       4                0
+ 838 SAR                          708                0
+ 840 SAVEPREVSSP                    4                0
+ 841 SBB                          438                0
+ 852 SETB                          50                0
+ 853 SETBE                         47                0
+ 854 SETL                          33                0
+ 855 SETLE                         19                0
+ 856 SETNB                         84                0
+ 857 SETNBE                       163                0
+ 858 SETNL                         28                0
+ 859 SETNLE                        93                0
+ 863 SETNZ                        569                0
+ 864 SETO                          13                0
+ 865 SETP                           3                0
+ 868 SETZ                         821                0
+ 869 SFENCE                        17                0
+ 878 SHL                         3753                0
+ 879 SHLD                          11                0
+ 881 SHR                         2534                0
+ 882 SHRD                          13                0
+ 884 SHUFPD                        54                0
+ 885 SHUFPS                        11                0
+ 897 STD                            1                0
+ 900 STMXCSR                       10                0
+ 908 SUB                        13290                0
+ 911 SUBSD                          2                0
+ 912 SUBSS                          4                0
+ 913 SUB_LOCK                      28                0
+ 915 SYSCALL                     1011                0
+ 932 TEST                       24432                0
+ 941 TZCNT                        126                0
+ 943 UCOMISD                       16                0
+ 944 UCOMISS                        4                0
+ 947 UD2                          311                0
+1002 VBROADCASTSS                   1                0
+1319 VMOVAPS                        8                0
+1320 VMOVD                         19                0
+1322 VMOVDQA                      464                0
+1324 VMOVDQA64                     32                0
+1325 VMOVDQU                      493                0
+1328 VMOVDQU64                    102                0
+1338 VMOVNTDQ                      32                0
+1342 VMOVQ                         16                0
+1349 VMOVUPS                      173                0
+1389 VPALIGNR                      60                0
+1390 VPAND                        218                0
+1392 VPANDN                       200                0
+1405 VPBROADCASTB                  10                0
+1406 VPBROADCASTD                   5                0
+1409 VPBROADCASTQ                   3                0
+1415 VPCMPEQB                     418                0
+1416 VPCMPEQD                     159                0
+1417 VPCMPEQQ                      20                0
+1423 VPCMPGTB                     400                0
+1427 VPCMPISTRI                    96                0
+1561 VPMINUB                       86                0
+1562 VPMINUD                       40                0
+1573 VPMOVMSKB                    492                0
+1617 VPOR                         251                0
+1658 VPSHUFB                        1                0
+1667 VPSLLDQ                       30                0
+1680 VPSRLDQ                       30                0
+1686 VPSUBB                        34                0
+1696 VPTEST                         6                0
+1713 VPXOR                         26                0
+1817 VZEROUPPER                   303                0
+1825 WRPKRU                         1                0
+1830 XABORT                         4                0
+1832 XADD_LOCK                     38                0
+1833 XBEGIN                         3                0
+1834 XCHG                         473                0
+1835 XEND                           1                0
+1836 XGETBV                         1                0
+1838 XOR                        14006                0
+1839 XORPD                          6                0
+1840 XORPS                          2                0
+1843 XRSTOR                         2                0
+1847 XSAVE                          1                0
+1849 XSAVEC                         1                0
+3000 *total                    504697                0
+3001 *mem-atomic                 1035                0
+3002 *stack-read                47286              123
+3003 *stack-write               51076                0
+3004 *iprel-read                 7809                9
+3005 *iprel-write                2735                0
+3007 *mem-read-1                10245              136
+3008 *mem-read-2                 1722                0
+3010 *mem-read-4                20687              114
+3014 *mem-read-8                62414              118
+3016 *mem-read-10                 100                0
+3022 *mem-read-16                8167                0
+3034 *mem-read-28                   6                0
+3038 *mem-read-32                 603                0
+3070 *mem-read-64                 320                0
+3518 *mem-write-0                   1                0
+3519 *mem-write-1                4354               10
+3520 *mem-write-2                 788                0
+3522 *mem-write-4               13984                3
+3526 *mem-write-8               51675               89
+3528 *mem-write-10                 46                0
+3534 *mem-write-16               5944                0
+3546 *mem-write-28                  5                0
+3550 *mem-write-32                289                0
+3582 *mem-write-64                214                0
+4030 LAST                           1                0
+4094 LAST                           2                0
+
+#
+# $dynamic-counts
+#
+#     opcode       count-unpredicated    count-predicated
+#
+  10 ADD                        59521                0
+  33 AND                        18182                0
+  67 BSF                         1014                0
+  68 BSR                            4                0
+  70 BT                            36                0
+  79 CALL_NEAR                   6555                0
+  98 CDQE                          28                0
+ 117 CLD                            1                0
+ 129 CMOVB                          0              135
+ 130 CMOVBE                         0               62
+ 131 CMOVL                          0                2
+ 133 CMOVNB                         0                5
+ 134 CMOVNBE                        0              101
+ 140 CMOVNZ                         0             1552
+ 143 CMOVS                          0                1
+ 144 CMOVZ                          0             1960
+ 145 CMP                        79882                0
+ 169 CMPXCHG                       87                0
+ 174 CMPXCHG_LOCK                  13                0
+ 178 CPUID                         23                0
+ 179 CQO                            2                0
+ 225 DIV                         3509                0
+ 354 IDIV                           2                0
+ 355 IMUL                        1337                0
+ 357 INC                            1                0
+ 380 JB                          6674                0
+ 381 JBE                         5241                0
+ 384 JL                            17                0
+ 385 JLE                          918                0
+ 386 JMP                        17464                0
+ 389 JNB                         4664                0
+ 390 JNBE                        8396                0
+ 391 JNL                            1                0
+ 392 JNLE                        2297                0
+ 395 JNS                         1037                0
+ 396 JNZ                        41995                0
+ 400 JS                           337                0
+ 401 JZ                         63178                0
+ 459 LEA                        31393                0
+ 499 MOV                       220061                0
+ 501 MOVAPS                       716                0
+ 503 MOVD                         142                0
+ 508 MOVDQA                      1908                0
+ 509 MOVDQU                       400                0
+ 511 MOVHPD                      1216                0
+ 512 MOVHPS                        10                0
+ 514 MOVLPD                      1216                0
+ 526 MOVQ                         748                0
+ 537 MOVSXD                      6050                0
+ 539 MOVUPS                       736                0
+ 540 MOVZX                      32192                0
+ 544 MUL                            3                0
+ 552 NEG                          225                0
+ 554 NOP                        11782                0
+ 563 NOT                          280                0
+ 565 OR                          2602                0
+ 582 PADDQ                         28                0
+ 599 PCMPEQB                     2614                0
+ 665 PMINUB                        82                0
+ 668 PMOVMSKB                    1319                0
+ 689 POP                        16601                0
+ 699 POR                          273                0
+ 712 PSHUFD                       140                0
+ 720 PSLLDQ                       454                0
+ 727 PSRLDQ                       140                0
+ 730 PSUBB                       1085                0
+ 745 PUNPCKLBW                    138                0
+ 747 PUNPCKLQDQ                   442                0
+ 748 PUNPCKLWD                    138                0
+ 749 PUSH                       19769                0
+ 759 PXOR                        1598                0
+ 776 RDTSC                         10                0
+ 822 RET_NEAR                    6551                0
+ 825 ROL                          114                0
+ 826 ROR                           20                0
+ 838 SAR                         3658                0
+ 841 SBB                            7                0
+ 852 SETB                         757                0
+ 853 SETBE                        284                0
+ 859 SETNLE                         1                0
+ 863 SETNZ                       2781                0
+ 864 SETO                           2                0
+ 868 SETZ                        1143                0
+ 878 SHL                         4195                0
+ 881 SHR                         9298                0
+ 884 SHUFPD                         9                0
+ 903 STOSQ                          0             1974
+ 908 SUB                        16048                0
+ 915 SYSCALL                      188                0
+ 932 TEST                       56152                0
+ 941 TZCNT                        642                0
+1320 VMOVD                         64                0
+1322 VMOVDQA                        3                0
+1325 VMOVDQU                      418                0
+1342 VMOVQ                          2                0
+1405 VPBROADCASTB                  56                0
+1415 VPCMPEQB                     982                0
+1561 VPMINUB                      272                0
+1573 VPMOVMSKB                    705                0
+1617 VPOR                           5                0
+1713 VPXOR                        611                0
+1817 VZEROUPPER                   663                0
+1834 XCHG                         723                0
+1836 XGETBV                         1                0
+1838 XOR                        12914                0
+1843 XRSTOR                        16                0
+1849 XSAVEC                        16                0
+3000 *total                    798228             5792
+3001 *mem-atomic                   19                0
+3002 *stack-read                71285                0
+3003 *stack-write               62288                0
+3004 *iprel-read                 9969                0
+3005 *iprel-write                1050                0
+3007 *mem-read-1                39435                0
+3008 *mem-read-2                 6897                0
+3010 *mem-read-4                28613                0
+3014 *mem-read-8               114312                0
+3022 *mem-read-16                1854                0
+3038 *mem-read-32                 961                0
+3519 *mem-write-1                3611                0
+3520 *mem-write-2                 145                0
+3522 *mem-write-4                8425                0
+3526 *mem-write-8               65544                0
+3534 *mem-write-16               1858                0
+3550 *mem-write-32                  4                0
+3582 *mem-write-64                 16                0
+4094 LAST                          16                0
+# $eof

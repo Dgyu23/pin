@@ -1,0 +1,848 @@
+Pin: pin-3.31-98869-fa6f126a8
+Copyright 2002-2024 Intel Corporation.
+ [tid:1057729] ins:lea rdi, ptr [rip+0x3dd1]
+ [tid:1057729] reg:rdi
+ [tid:1057729] ins:lea rsi, ptr [rip+0x3dca]
+ [tid:1057729] reg:rsi
+ [tid:1057729] ins:sub rsi, rdi
+ [tid:1057729] reg:rsi
+ [tid:1057729] ins:mov rax, rsi
+ [tid:1057729] reg:rax
+ [tid:1057729] ins:shr rsi, 0x3f
+ [tid:1057729] reg:rsi
+ [tid:1057729] ins:sar rax, 0x3
+ [tid:1057729] reg:rax
+ [tid:1057729] ins:add rsi, rax
+ [tid:1057729] reg:rsi
+ [tid:1057729] ins:sar rsi, 0x1
+ [tid:1057729] reg:rsi
+ [tid:1057729] ins:mov rax, qword ptr [rip+0x3d85]
+ [tid:1057729] reg:rax
+ [tid:1057729] ins:test rax, rax
+ [tid:1057729] reg:rflags
+ [tid:1057729] ins:push rbp
+ [tid:1057729] reg:rsp
+ [tid:1057729] ins:mov rbp, rsp
+ [tid:1057729] reg:rbp
+ [tid:1057729] ins:mov esi, 0xffff
+ [tid:1057729] reg:esi
+ [tid:1057729] ins:mov edi, 0x1
+ [tid:1057729] reg:edi
+ [tid:1057729] ins:push rbp
+ [tid:1057729] reg:rsp
+ [tid:1057729] ins:mov rbp, rsp
+ [tid:1057729] reg:rbp
+ [tid:1057729] ins:sub rsp, 0x10
+ [tid:1057729] reg:rsp
+ [tid:1057729] ins:cmp dword ptr [rbp-0x4], 0x1
+ [tid:1057729] reg:rflags
+ [tid:1057729] ins:cmp dword ptr [rbp-0x8], 0xffff
+ [tid:1057729] reg:rflags
+ [tid:1057729] ins:lea rdi, ptr [rip+0x386a]
+ [tid:1057729] reg:rdi
+ [tid:1057729] ins:lea rdx, ptr [rip+0x3715]
+ [tid:1057729] reg:rdx
+ [tid:1057729] ins:lea rsi, ptr [rip+0x3857]
+ [tid:1057729] reg:rsi
+ [tid:1057729] ins:mov rax, qword ptr [rip+0x36f7]
+ [tid:1057729] reg:rax
+ [tid:1057729] ins:mov rdi, rax
+ [tid:1057729] reg:rdi
+ [tid:1057729] ins:leave 
+ [tid:1057729] reg:rsp
+ [tid:1057729] ins:pop rbp
+ [tid:1057729] reg:rsp
+ [tid:1057729] ins:push rbp
+ [tid:1057729] reg:rsp
+ [tid:1057729] ins:mov rbp, rsp
+ [tid:1057729] reg:rbp
+ [tid:1057729] ins:push r15
+ [tid:1057729] reg:rsp
+ [tid:1057729] ins:push r14
+ [tid:1057729] reg:rsp
+ [tid:1057729] ins:push r13
+ [tid:1057729] reg:rsp
+ [tid:1057729] ins:push r12
+ [tid:1057729] reg:rsp
+ [tid:1057729] ins:push rbx
+ [tid:1057729] reg:rsp
+ [tid:1057729] ins:sub rsp, 0xe8
+ [tid:1057729] reg:rsp
+ [tid:1057729] ins:mov rax, qword ptr fs:[0x28]
+ [tid:1057729] reg:rax
+ [tid:1057729] ins:xor eax, eax
+ [tid:1057729] reg:eax
+ [tid:1057729] ins:lea rax, ptr [rbp-0x50]
+ [tid:1057729] reg:rax
+ [tid:1057729] ins:lea rax, ptr [rbp-0x70]
+ [tid:1057729] reg:rax
+ [tid:1057729] ins:mov rdi, rax
+ [tid:1057729] reg:rdi
+ [tid:1057729] ins:push rbp
+ [tid:1057729] reg:rsp
+ [tid:1057729] ins:mov rbp, rsp
+ [tid:1057729] reg:rbp
+ [tid:1057729] ins:sub rsp, 0x10
+ [tid:1057729] reg:rsp
+ [tid:1057729] ins:mov rax, qword ptr [rbp-0x8]
+ [tid:1057729] reg:rax
+ [tid:1057729] ins:mov rdi, rax
+ [tid:1057729] reg:rdi
+ [tid:1057729] ins:push rbp
+ [tid:1057729] reg:rsp
+ [tid:1057729] ins:mov rbp, rsp
+ [tid:1057729] reg:rbp
+ [tid:1057729] ins:pop rbp
+ [tid:1057729] reg:rsp
+ [tid:1057729] ins:leave 
+ [tid:1057729] reg:rsp
+ [tid:1057729] ins:lea rdx, ptr [rbp-0x70]
+ [tid:1057729] reg:rdx
+ [tid:1057729] ins:mov rcx, qword ptr [rbp-0x110]
+ [tid:1057729] reg:rcx
+ [tid:1057729] ins:mov rbx, qword ptr [rbp-0x108]
+ [tid:1057729] reg:rbx
+ [tid:1057729] ins:mov rsi, rcx
+ [tid:1057729] reg:rsi
+ [tid:1057729] ins:mov rdi, rbx
+ [tid:1057729] reg:rdi
+ [tid:1057729] ins:mov rdi, rbx
+ [tid:1057729] reg:rdi
+ [tid:1057729] ins:lea rax, ptr [rbp-0xd0]
+ [tid:1057729] reg:rax
+ [tid:1057729] ins:mov rcx, rdx
+ [tid:1057729] reg:rcx
+ [tid:1057729] ins:mov rdx, rdi
+ [tid:1057729] reg:rdx
+ [tid:1057729] ins:mov rdi, rax
+ [tid:1057729] reg:rdi
+ [tid:1057729] ins:push rbp
+ [tid:1057729] reg:rsp
+ [tid:1057729] ins:mov rbp, rsp
+ [tid:1057729] reg:rbp
+ [tid:1057729] ins:push rbx
+ [tid:1057729] reg:rsp
+ [tid:1057729] ins:sub rsp, 0x38
+ [tid:1057729] reg:rsp
+ [tid:1057729] ins:mov rax, rsi
+ [tid:1057729] reg:rax
+ [tid:1057729] ins:mov rsi, rdx
+ [tid:1057729] reg:rsi
+ [tid:1057729] ins:mov rdx, rsi
+ [tid:1057729] reg:rdx
+ [tid:1057729] ins:mov rax, qword ptr fs:[0x28]
+ [tid:1057729] reg:rax
+ [tid:1057729] ins:xor eax, eax
+ [tid:1057729] reg:eax
+ [tid:1057729] ins:mov rax, qword ptr [rbp-0x28]
+ [tid:1057729] reg:rax
+ [tid:1057729] ins:mov rdx, qword ptr [rbp-0x30]
+ [tid:1057729] reg:rdx
+ [tid:1057729] ins:mov rsi, rdx
+ [tid:1057729] reg:rsi
+ [tid:1057729] ins:mov rdi, rax
+ [tid:1057729] reg:rdi
+ [tid:1057729] ins:push rbp
+ [tid:1057729] reg:rsp
+ [tid:1057729] ins:mov rbp, rsp
+ [tid:1057729] reg:rbp
+ [tid:1057729] ins:sub rsp, 0x10
+ [tid:1057729] reg:rsp
+ [tid:1057729] ins:mov rax, qword ptr [rbp-0x8]
+ [tid:1057729] reg:rax
+ [tid:1057729] ins:mov rdx, qword ptr [rbp-0x10]
+ [tid:1057729] reg:rdx
+ [tid:1057729] ins:mov rsi, rdx
+ [tid:1057729] reg:rsi
+ [tid:1057729] ins:mov rdi, rax
+ [tid:1057729] reg:rdi
+ [tid:1057729] ins:push rbp
+ [tid:1057729] reg:rsp
+ [tid:1057729] ins:mov rbp, rsp
+ [tid:1057729] reg:rbp
+ [tid:1057729] ins:sub rsp, 0x10
+ [tid:1057729] reg:rsp
+ [tid:1057729] ins:mov rdx, qword ptr [rbp-0x10]
+ [tid:1057729] reg:rdx
+ [tid:1057729] ins:mov rax, qword ptr [rbp-0x8]
+ [tid:1057729] reg:rax
+ [tid:1057729] ins:mov rsi, rdx
+ [tid:1057729] reg:rsi
+ [tid:1057729] ins:mov rdi, rax
+ [tid:1057729] reg:rdi
+ [tid:1057729] ins:push rbp
+ [tid:1057729] reg:rsp
+ [tid:1057729] ins:mov rbp, rsp
+ [tid:1057729] reg:rbp
+ [tid:1057729] ins:sub rsp, 0x10
+ [tid:1057729] reg:rsp
+ [tid:1057729] ins:mov rdx, qword ptr [rbp-0x10]
+ [tid:1057729] reg:rdx
+ [tid:1057729] ins:mov rax, qword ptr [rbp-0x8]
+ [tid:1057729] reg:rax
+ [tid:1057729] ins:mov rsi, rdx
+ [tid:1057729] reg:rsi
+ [tid:1057729] ins:mov rdi, rax
+ [tid:1057729] reg:rdi
+ [tid:1057729] ins:push rbp
+ [tid:1057729] reg:rsp
+ [tid:1057729] ins:mov rbp, rsp
+ [tid:1057729] reg:rbp
+ [tid:1057729] ins:pop rbp
+ [tid:1057729] reg:rsp
+ [tid:1057729] ins:leave 
+ [tid:1057729] reg:rbp
+ [tid:1057729] ins:mov rax, qword ptr [rbp-0x8]
+ [tid:1057729] reg:rax
+ [tid:1057729] ins:mov rdi, rax
+ [tid:1057729] reg:rdi
+ [tid:1057729] ins:push rbp
+ [tid:1057729] reg:rsp
+ [tid:1057729] ins:mov rbp, rsp
+ [tid:1057729] reg:rbp
+ [tid:1057729] ins:mov rax, qword ptr [rbp-0x8]
+ [tid:1057729] reg:rax
+ [tid:1057729] ins:mov rax, qword ptr [rbp-0x8]
+ [tid:1057729] reg:rax
+ [tid:1057729] ins:mov rax, qword ptr [rbp-0x8]
+ [tid:1057729] reg:rax
+ [tid:1057729] ins:pop rbp
+ [tid:1057729] reg:rbp
+ [tid:1057729] ins:leave 
+ [tid:1057729] reg:rbp
+ [tid:1057729] ins:leave 
+ [tid:1057729] reg:rsp
+ [tid:1057729] ins:lea rax, ptr [rbp-0x40]
+ [tid:1057729] reg:rax
+ [tid:1057729] ins:mov rdi, rax
+ [tid:1057729] reg:rdi
+ [tid:1057729] ins:push rbp
+ [tid:1057729] reg:rsp
+ [tid:1057729] ins:mov rbp, rsp
+ [tid:1057729] reg:rbp
+ [tid:1057729] ins:push rbx
+ [tid:1057729] reg:rsp
+ [tid:1057729] ins:sub rsp, 0x18
+ [tid:1057729] reg:rsp
+ [tid:1057729] ins:mov rax, qword ptr [rbp-0x18]
+ [tid:1057729] reg:rax
+ [tid:1057729] ins:mov rdi, rax
+ [tid:1057729] reg:rdi
+ [tid:1057729] ins:push rbp
+ [tid:1057729] reg:rsp
+ [tid:1057729] ins:mov rbp, rsp
+ [tid:1057729] reg:rbp
+ [tid:1057729] ins:mov rax, qword ptr [rbp-0x8]
+ [tid:1057729] reg:rax
+ [tid:1057729] ins:mov rax, qword ptr [rax]
+ [tid:1057729] reg:rax
+ [tid:1057729] ins:pop rbp
+ [tid:1057729] reg:rsp
+ [tid:1057729] ins:mov rbx, rax
+ [tid:1057729] reg:rbx
+ [tid:1057729] ins:mov rax, qword ptr [rbp-0x18]
+ [tid:1057729] reg:rax
+ [tid:1057729] ins:mov rdi, rax
+ [tid:1057729] reg:rdi
+ [tid:1057729] ins:push rbp
+ [tid:1057729] reg:rsp
+ [tid:1057729] ins:mov rbp, rsp
+ [tid:1057729] reg:rbp
+ [tid:1057729] ins:mov rax, qword ptr [rbp-0x8]
+ [tid:1057729] reg:rax
+ [tid:1057729] ins:mov rax, qword ptr [rax+0x8]
+ [tid:1057729] reg:rax
+ [tid:1057729] ins:pop rbp
+ [tid:1057729] reg:rsp
+ [tid:1057729] ins:shl rax, 0x2
+ [tid:1057729] reg:rax
+ [tid:1057729] ins:add rax, rbx
+ [tid:1057729] reg:rax
+ [tid:1057729] ins:add rsp, 0x18
+ [tid:1057729] reg:rsp
+ [tid:1057729] ins:pop rbx
+ [tid:1057729] reg:rbx
+ [tid:1057729] ins:pop rbp
+ [tid:1057729] reg:rsp
+ [tid:1057729] ins:mov rbx, rax
+ [tid:1057729] reg:rbx
+ [tid:1057729] ins:lea rax, ptr [rbp-0x40]
+ [tid:1057729] reg:rax
+ [tid:1057729] ins:mov rdi, rax
+ [tid:1057729] reg:rdi
+ [tid:1057729] ins:mov rcx, rax
+ [tid:1057729] reg:rcx
+ [tid:1057729] ins:mov rax, qword ptr [rbp-0x28]
+ [tid:1057729] reg:rax
+ [tid:1057729] ins:mov rdx, rbx
+ [tid:1057729] reg:rdx
+ [tid:1057729] ins:mov rsi, rcx
+ [tid:1057729] reg:rsi
+ [tid:1057729] ins:mov rdi, rax
+ [tid:1057729] reg:rdi
+ [tid:1057729] ins:push rbp
+ [tid:1057729] reg:rsp
+ [tid:1057729] ins:mov rbp, rsp
+ [tid:1057729] reg:rbp
+ [tid:1057729] ins:push rbx
+ [tid:1057729] reg:rsp
+ [tid:1057729] ins:sub rsp, 0x38
+ [tid:1057729] reg:rsp
+ [tid:1057729] ins:mov rdx, qword ptr [rbp-0x38]
+ [tid:1057729] reg:rdx
+ [tid:1057729] ins:mov rax, qword ptr [rbp-0x30]
+ [tid:1057729] reg:rax
+ [tid:1057729] ins:mov rsi, rdx
+ [tid:1057729] reg:rsi
+ [tid:1057729] ins:mov rdi, rax
+ [tid:1057729] reg:rdi
+ [tid:1057729] ins:push rbp
+ [tid:1057729] reg:rsp
+ [tid:1057729] ins:mov rbp, rsp
+ [tid:1057729] reg:rbp
+ [tid:1057729] ins:sub rsp, 0x20
+ [tid:1057729] reg:rsp
+ [tid:1057729] ins:mov rax, qword ptr fs:[0x28]
+ [tid:1057729] reg:rax
+ [tid:1057729] ins:xor eax, eax
+ [tid:1057729] reg:eax
+ [tid:1057729] ins:lea rax, ptr [rbp-0x18]
+ [tid:1057729] reg:rax
+ [tid:1057729] ins:mov rdi, rax
+ [tid:1057729] reg:rdi
+ [tid:1057729] ins:push rbp
+ [tid:1057729] reg:rsp
+ [tid:1057729] ins:mov rbp, rsp
+ [tid:1057729] reg:rbp
+ [tid:1057729] ins:pop rbp
+ [tid:1057729] reg:rsp
+ [tid:1057729] ins:mov rax, qword ptr [rbp-0x18]
+ [tid:1057729] reg:rax
+ [tid:1057729] ins:mov rdx, qword ptr [rbp-0x20]
+ [tid:1057729] reg:rdx
+ [tid:1057729] ins:mov rsi, rdx
+ [tid:1057729] reg:rsi
+ [tid:1057729] ins:mov rdi, rax
+ [tid:1057729] reg:rdi
+ [tid:1057729] ins:push rbp
+ [tid:1057729] reg:rsp
+ [tid:1057729] ins:mov rbp, rsp
+ [tid:1057729] reg:rbp
+ [tid:1057729] ins:mov rax, qword ptr [rbp-0x10]
+ [tid:1057729] reg:rax
+ [tid:1057729] ins:sub rax, qword ptr [rbp-0x8]
+ [tid:1057729] reg:rax
+ [tid:1057729] ins:sar rax, 0x2
+ [tid:1057729] reg:rax
+ [tid:1057729] ins:pop rbp
+ [tid:1057729] reg:rbp
+ [tid:1057729] ins:mov rcx, qword ptr [rbp-0x8]
+ [tid:1057729] reg:rcx
+ [tid:1057729] ins:xor rcx, qword ptr fs:[0x28]
+ [tid:1057729] reg:rcx
+ [tid:1057729] ins:leave 
+ [tid:1057729] reg:rsp
+ [tid:1057729] ins:mov rbx, qword ptr [rbp-0x28]
+ [tid:1057729] reg:rbx
+ [tid:1057729] ins:mov rax, qword ptr [rbp-0x28]
+ [tid:1057729] reg:rax
+ [tid:1057729] ins:mov rdi, rax
+ [tid:1057729] reg:rdi
+ [tid:1057729] ins:push rbp
+ [tid:1057729] reg:rsp
+ [tid:1057729] ins:mov rbp, rsp
+ [tid:1057729] reg:rbp
+ [tid:1057729] ins:mov rax, qword ptr [rbp-0x8]
+ [tid:1057729] reg:rax
+ [tid:1057729] ins:pop rbp
+ [tid:1057729] reg:rsp
+ [tid:1057729] ins:mov rdx, rax
+ [tid:1057729] reg:rdx
+ [tid:1057729] ins:mov rax, qword ptr [rbp-0x18]
+ [tid:1057729] reg:rax
+ [tid:1057729] ins:mov rsi, rdx
+ [tid:1057729] reg:rsi
+ [tid:1057729] ins:mov rdi, rax
+ [tid:1057729] reg:rdi
+ [tid:1057729] ins:push rbp
+ [tid:1057729] reg:rsp
+ [tid:1057729] ins:mov rbp, rsp
+ [tid:1057729] reg:rbp
+ [tid:1057729] ins:push rbx
+ [tid:1057729] reg:rsp
+ [tid:1057729] ins:sub rsp, 0x28
+ [tid:1057729] reg:rsp
+ [tid:1057729] ins:mov rax, qword ptr fs:[0x28]
+ [tid:1057729] reg:rax
+ [tid:1057729] ins:xor eax, eax
+ [tid:1057729] reg:eax
+ [tid:1057729] ins:mov rdx, qword ptr [rbp-0x30]
+ [tid:1057729] reg:rdx
+ [tid:1057729] ins:lea rax, ptr [rbp-0x19]
+ [tid:1057729] reg:rax
+ [tid:1057729] ins:mov rsi, rdx
+ [tid:1057729] reg:rsi
+ [tid:1057729] ins:mov rdi, rax
+ [tid:1057729] reg:rdi
+ [tid:1057729] ins:lea rax, ptr [rbp-0x19]
+ [tid:1057729] reg:rax
+ [tid:1057729] ins:mov rdi, rax
+ [tid:1057729] reg:rdi
+ [tid:1057729] ins:push rbp
+ [tid:1057729] reg:rsp
+ [tid:1057729] ins:mov rbp, rsp
+ [tid:1057729] reg:rbp
+ [tid:1057729] ins:sub rsp, 0x30
+ [tid:1057729] reg:rsp
+ [tid:1057729] ins:mov rax, qword ptr fs:[0x28]
+ [tid:1057729] reg:rax
+ [tid:1057729] ins:xor eax, eax
+ [tid:1057729] reg:eax
+ [tid:1057729] ins:mov rax, 0x1fffffffffffffff
+ [tid:1057729] reg:rax
+ [tid:1057729] ins:mov rax, qword ptr [rbp-0x28]
+ [tid:1057729] reg:rax
+ [tid:1057729] ins:mov rdi, rax
+ [tid:1057729] reg:rdi
+ [tid:1057729] ins:push rbp
+ [tid:1057729] reg:rsp
+ [tid:1057729] ins:mov rbp, rsp
+ [tid:1057729] reg:rbp
+ [tid:1057729] ins:sub rsp, 0x10
+ [tid:1057729] reg:rsp
+ [tid:1057729] ins:mov rax, qword ptr [rbp-0x8]
+ [tid:1057729] reg:rax
+ [tid:1057729] ins:mov rdi, rax
+ [tid:1057729] reg:rdi
+ [tid:1057729] ins:push rbp
+ [tid:1057729] reg:rsp
+ [tid:1057729] ins:mov rbp, rsp
+ [tid:1057729] reg:rbp
+ [tid:1057729] ins:mov rax, 0x1fffffffffffffff
+ [tid:1057729] reg:rax
+ [tid:1057729] ins:pop rbp
+ [tid:1057729] reg:rsp
+ [tid:1057729] ins:leave 
+ [tid:1057729] reg:rbp
+ [tid:1057729] ins:lea rdx, ptr [rbp-0x10]
+ [tid:1057729] reg:rdx
+ [tid:1057729] ins:lea rax, ptr [rbp-0x18]
+ [tid:1057729] reg:rax
+ [tid:1057729] ins:mov rsi, rdx
+ [tid:1057729] reg:rsi
+ [tid:1057729] ins:mov rdi, rax
+ [tid:1057729] reg:rdi
+ [tid:1057729] ins:push rbp
+ [tid:1057729] reg:rsp
+ [tid:1057729] ins:mov rbp, rsp
+ [tid:1057729] reg:rbp
+ [tid:1057729] ins:mov rax, qword ptr [rbp-0x10]
+ [tid:1057729] reg:rax
+ [tid:1057729] ins:mov rdx, qword ptr [rax]
+ [tid:1057729] reg:rdx
+ [tid:1057729] ins:mov rax, qword ptr [rbp-0x8]
+ [tid:1057729] reg:rax
+ [tid:1057729] ins:mov rax, qword ptr [rax]
+ [tid:1057729] reg:rax
+ [tid:1057729] ins:cmp rdx, rax
+ [tid:1057729] reg:rflags
+ [tid:1057729] ins:mov rax, qword ptr [rbp-0x10]
+ [tid:1057729] reg:rax
+ [tid:1057729] ins:mov rax, qword ptr [rbp-0x8]
+ [tid:1057729] reg:rax
+ [tid:1057729] ins:pop rbp
+ [tid:1057729] reg:rbp
+ [tid:1057729] ins:mov rax, qword ptr [rax]
+ [tid:1057729] reg:rax
+ [tid:1057729] ins:mov rcx, qword ptr [rbp-0x8]
+ [tid:1057729] reg:rcx
+ [tid:1057729] ins:xor rcx, qword ptr fs:[0x28]
+ [tid:1057729] reg:rcx
+ [tid:1057729] ins:leave 
+ [tid:1057729] reg:rbp
+ [tid:1057729] ins:cmp qword ptr [rbp-0x28], rax
+ [tid:1057729] reg:rflags
+ [tid:1057729] NORMAL FLAG REG: inst cmp qword ptr [rbp-0x28], rax
+ [tid:1057729] ins:setnbe bl
+ [tid:1057729] reg:bl
+ [tid:1057729] ins:lea rax, ptr [rbp-0x19]
+ [tid:1057729] reg:rax
+ [tid:1057729] ins:mov rdi, rax
+ [tid:1057729] reg:rdi
+ [tid:1057729] ins:push rbp
+ [tid:1057729] reg:rsp
+ [tid:1057729] ins:mov rbp, rsp
+ [tid:1057729] reg:rbp
+ [tid:1057729] ins:sub rsp, 0x10
+ [tid:1057729] reg:rsp
+ [tid:1057729] ins:mov rax, qword ptr [rbp-0x8]
+ [tid:1057729] reg:rax
+ [tid:1057729] ins:mov rdi, rax
+ [tid:1057729] reg:rdi
+ [tid:1057729] ins:push rbp
+ [tid:1057729] reg:rsp
+ [tid:1057729] ins:mov rbp, rsp
+ [tid:1057729] reg:rbp
+ [tid:1057729] ins:pop rbp
+ [tid:1057729] reg:rsp
+ [tid:1057729] ins:leave 
+ [tid:1057729] reg:rsp
+ [tid:1057729] ins:test bl, bl
+ [tid:1057729] reg:rflags
+ [tid:1057729] ins:lea rdi, ptr [rip+0x124b]
+ [tid:1057729] reg:rdi
+ [tid:1057729] ins:mov rax, qword ptr [rbp-0x28]
+ [tid:1057729] reg:rax
+ [tid:1057729] ins:mov rcx, qword ptr [rbp-0x18]
+ [tid:1057729] reg:rcx
+ [tid:1057729] ins:xor rcx, qword ptr fs:[0x28]
+ [tid:1057729] reg:rcx
+ [tid:1057729] ins:add rsp, 0x28
+ [tid:1057729] reg:rsp
+ [tid:1057729] ins:pop rbx
+ [tid:1057729] reg:rsp
+ [tid:1057729] ins:pop rbp
+ [tid:1057729] reg:rbp
+ [tid:1057729] ins:mov rsi, rax
+ [tid:1057729] reg:rsi
+ [tid:1057729] ins:mov rdi, rbx
+ [tid:1057729] reg:rdi
+ [tid:1057729] ins:push rbp
+ [tid:1057729] reg:rsp
+ [tid:1057729] ins:mov rbp, rsp
+ [tid:1057729] reg:rbp
+ [tid:1057729] ins:sub rsp, 0x10
+ [tid:1057729] reg:rsp
+ [tid:1057729] ins:cmp qword ptr [rbp-0x10], 0x0
+ [tid:1057729] reg:rflags
+ [tid:1057729] ins:mov rax, qword ptr [rbp-0x8]
+ [tid:1057729] reg:rax
+ [tid:1057729] ins:mov rdx, qword ptr [rbp-0x10]
+ [tid:1057729] reg:rdx
+ [tid:1057729] ins:mov rsi, rdx
+ [tid:1057729] reg:rsi
+ [tid:1057729] ins:mov rdi, rax
+ [tid:1057729] reg:rdi
+ [tid:1057729] ins:push rbp
+ [tid:1057729] reg:rsp
+ [tid:1057729] ins:mov rbp, rsp
+ [tid:1057729] reg:rbp
+ [tid:1057729] ins:sub rsp, 0x10
+ [tid:1057729] reg:rsp
+ [tid:1057729] ins:mov rcx, qword ptr [rbp-0x10]
+ [tid:1057729] reg:rcx
+ [tid:1057729] ins:mov rax, qword ptr [rbp-0x8]
+ [tid:1057729] reg:rax
+ [tid:1057729] ins:mov edx, 0x0
+ [tid:1057729] reg:edx
+ [tid:1057729] ins:mov rsi, rcx
+ [tid:1057729] reg:rsi
+ [tid:1057729] ins:mov rdi, rax
+ [tid:1057729] reg:rdi
+ [tid:1057729] ins:push rbp
+ [tid:1057729] reg:rsp
+ [tid:1057729] ins:mov rbp, rsp
+ [tid:1057729] reg:rbp
+ [tid:1057729] ins:sub rsp, 0x20
+ [tid:1057729] reg:rsp
+ [tid:1057729] ins:mov rax, qword ptr [rbp-0x8]
+ [tid:1057729] reg:rax
+ [tid:1057729] ins:mov rdi, rax
+ [tid:1057729] reg:rdi
+ [tid:1057729] ins:cmp qword ptr [rbp-0x10], rax
+ [tid:1057729] reg:rflags
+ [tid:1057729] NORMAL FLAG REG: inst cmp qword ptr [rbp-0x10], rax
+ [tid:1057729] ins:setnbe al
+ [tid:1057729] reg:al
+ [tid:1057729] ins:test al, al
+ [tid:1057729] reg:rflags
+ [tid:1057729] ins:mov rax, qword ptr [rbp-0x10]
+ [tid:1057729] reg:rax
+ [tid:1057729] ins:shl rax, 0x2
+ [tid:1057729] reg:rax
+ [tid:1057729] ins:mov rdi, rax
+ [tid:1057729] reg:rdi
+ [tid:1057729] ins:leave 
+ [tid:1057729] reg:rbp
+ [tid:1057729] ins:leave 
+ [tid:1057729] reg:rbp
+ [tid:1057729] ins:leave 
+ [tid:1057729] reg:rsp
+ [tid:1057729] ins:mov rdx, qword ptr [rbp-0x28]
+ [tid:1057729] reg:rdx
+ [tid:1057729] ins:mov rax, qword ptr [rbp-0x28]
+ [tid:1057729] reg:rax
+ [tid:1057729] ins:mov rax, qword ptr [rax]
+ [tid:1057729] reg:rax
+ [tid:1057729] ins:mov rdx, qword ptr [rbp-0x18]
+ [tid:1057729] reg:rdx
+ [tid:1057729] ins:shl rdx, 0x2
+ [tid:1057729] reg:rdx
+ [tid:1057729] ins:add rdx, rax
+ [tid:1057729] reg:rdx
+ [tid:1057729] ins:mov rax, qword ptr [rbp-0x28]
+ [tid:1057729] reg:rax
+ [tid:1057729] ins:mov rax, qword ptr [rbp-0x28]
+ [tid:1057729] reg:rax
+ [tid:1057729] ins:mov rdi, rax
+ [tid:1057729] reg:rdi
+ [tid:1057729] ins:mov rcx, rax
+ [tid:1057729] reg:rcx
+ [tid:1057729] ins:mov rax, qword ptr [rbp-0x28]
+ [tid:1057729] reg:rax
+ [tid:1057729] ins:mov rdx, qword ptr [rax]
+ [tid:1057729] reg:rdx
+ [tid:1057729] ins:mov rsi, qword ptr [rbp-0x38]
+ [tid:1057729] reg:rsi
+ [tid:1057729] ins:mov rax, qword ptr [rbp-0x30]
+ [tid:1057729] reg:rax
+ [tid:1057729] ins:mov rdi, rax
+ [tid:1057729] reg:rdi
+ [tid:1057729] ins:push rbp
+ [tid:1057729] reg:rsp
+ [tid:1057729] ins:mov rbp, rsp
+ [tid:1057729] reg:rbp
+ [tid:1057729] ins:sub rsp, 0x20
+ [tid:1057729] reg:rsp
+ [tid:1057729] ins:mov rdx, qword ptr [rbp-0x18]
+ [tid:1057729] reg:rdx
+ [tid:1057729] ins:mov rcx, qword ptr [rbp-0x10]
+ [tid:1057729] reg:rcx
+ [tid:1057729] ins:mov rax, qword ptr [rbp-0x8]
+ [tid:1057729] reg:rax
+ [tid:1057729] ins:mov rsi, rcx
+ [tid:1057729] reg:rsi
+ [tid:1057729] ins:mov rdi, rax
+ [tid:1057729] reg:rdi
+ [tid:1057729] ins:push rbp
+ [tid:1057729] reg:rsp
+ [tid:1057729] ins:mov rbp, rsp
+ [tid:1057729] reg:rbp
+ [tid:1057729] ins:sub rsp, 0x30
+ [tid:1057729] reg:rsp
+ [tid:1057729] ins:mov rdx, qword ptr [rbp-0x28]
+ [tid:1057729] reg:rdx
+ [tid:1057729] ins:mov rcx, qword ptr [rbp-0x20]
+ [tid:1057729] reg:rcx
+ [tid:1057729] ins:mov rax, qword ptr [rbp-0x18]
+ [tid:1057729] reg:rax
+ [tid:1057729] ins:mov rsi, rcx
+ [tid:1057729] reg:rsi
+ [tid:1057729] ins:mov rdi, rax
+ [tid:1057729] reg:rdi
+ [tid:1057729] ins:push rbp
+ [tid:1057729] reg:rsp
+ [tid:1057729] ins:mov rbp, rsp
+ [tid:1057729] reg:rbp
+ [tid:1057729] ins:sub rsp, 0x20
+ [tid:1057729] reg:rsp
+ [tid:1057729] ins:mov rdx, qword ptr [rbp-0x18]
+ [tid:1057729] reg:rdx
+ [tid:1057729] ins:mov rcx, qword ptr [rbp-0x10]
+ [tid:1057729] reg:rcx
+ [tid:1057729] ins:mov rax, qword ptr [rbp-0x8]
+ [tid:1057729] reg:rax
+ [tid:1057729] ins:mov rsi, rcx
+ [tid:1057729] reg:rsi
+ [tid:1057729] ins:mov rdi, rax
+ [tid:1057729] reg:rdi
+ [tid:1057729] ins:push rbp
+ [tid:1057729] reg:rsp
+ [tid:1057729] ins:mov rbp, rsp
+ [tid:1057729] reg:rbp
+ [tid:1057729] ins:push rbx
+ [tid:1057729] reg:rsp
+ [tid:1057729] ins:sub rsp, 0x28
+ [tid:1057729] reg:rsp
+ [tid:1057729] ins:mov rax, qword ptr [rbp-0x20]
+ [tid:1057729] reg:rax
+ [tid:1057729] ins:mov rdi, rax
+ [tid:1057729] reg:rdi
+ [tid:1057729] ins:push rbp
+ [tid:1057729] reg:rsp
+ [tid:1057729] ins:mov rbp, rsp
+ [tid:1057729] reg:rbp
+ [tid:1057729] ins:mov rax, qword ptr [rbp-0x8]
+ [tid:1057729] reg:rax
+ [tid:1057729] ins:pop rbp
+ [tid:1057729] reg:rbp
+ [tid:1057729] ins:mov rbx, rax
+ [tid:1057729] reg:rbx
+ [tid:1057729] ins:mov rax, qword ptr [rbp-0x18]
+ [tid:1057729] reg:rax
+ [tid:1057729] ins:mov rdi, rax
+ [tid:1057729] reg:rdi
+ [tid:1057729] ins:mov rcx, rax
+ [tid:1057729] reg:rcx
+ [tid:1057729] ins:mov rax, qword ptr [rbp-0x28]
+ [tid:1057729] reg:rax
+ [tid:1057729] ins:mov rdx, rax
+ [tid:1057729] reg:rdx
+ [tid:1057729] ins:mov rsi, rbx
+ [tid:1057729] reg:rsi
+ [tid:1057729] ins:mov rdi, rcx
+ [tid:1057729] reg:rdi
+ [tid:1057729] ins:push rbp
+ [tid:1057729] reg:rsp
+ [tid:1057729] ins:mov rbp, rsp
+ [tid:1057729] reg:rbp
+ [tid:1057729] ins:push r12
+ [tid:1057729] reg:rsp
+ [tid:1057729] ins:push rbx
+ [tid:1057729] reg:rsp
+ [tid:1057729] ins:sub rsp, 0x20
+ [tid:1057729] reg:rsp
+ [tid:1057729] ins:mov rax, qword ptr [rbp-0x28]
+ [tid:1057729] reg:rax
+ [tid:1057729] ins:mov rdi, rax
+ [tid:1057729] reg:rdi
+ [tid:1057729] ins:push rbp
+ [tid:1057729] reg:rsp
+ [tid:1057729] ins:mov rbp, rsp
+ [tid:1057729] reg:rbp
+ [tid:1057729] ins:mov rax, qword ptr [rbp-0x8]
+ [tid:1057729] reg:rax
+ [tid:1057729] ins:pop rbp
+ [tid:1057729] reg:rsp
+ [tid:1057729] ins:mov r12, rax
+ [tid:1057729] reg:r12
+ [tid:1057729] ins:mov rax, qword ptr [rbp-0x20]
+ [tid:1057729] reg:rax
+ [tid:1057729] ins:mov rdi, rax
+ [tid:1057729] reg:rdi
+ [tid:1057729] ins:push rbp
+ [tid:1057729] reg:rsp
+ [tid:1057729] ins:mov rbp, rsp
+ [tid:1057729] reg:rbp
+ [tid:1057729] ins:mov rax, qword ptr [rbp-0x8]
+ [tid:1057729] reg:rax
+ [tid:1057729] ins:pop rbp
+ [tid:1057729] reg:rsp
+ [tid:1057729] ins:mov rbx, rax
+ [tid:1057729] reg:rbx
+ [tid:1057729] ins:mov rax, qword ptr [rbp-0x18]
+ [tid:1057729] reg:rax
+ [tid:1057729] ins:mov rdi, rax
+ [tid:1057729] reg:rdi
+ [tid:1057729] ins:mov rdx, r12
+ [tid:1057729] reg:rdx
+ [tid:1057729] ins:mov rsi, rbx
+ [tid:1057729] reg:rsi
+ [tid:1057729] ins:mov rdi, rax
+ [tid:1057729] reg:rdi
+ [tid:1057729] ins:push rbp
+ [tid:1057729] reg:rsp
+ [tid:1057729] ins:mov rbp, rsp
+ [tid:1057729] reg:rbp
+ [tid:1057729] ins:sub rsp, 0x30
+ [tid:1057729] reg:rsp
+ [tid:1057729] ins:mov rdx, qword ptr [rbp-0x28]
+ [tid:1057729] reg:rdx
+ [tid:1057729] ins:mov rcx, qword ptr [rbp-0x20]
+ [tid:1057729] reg:rcx
+ [tid:1057729] ins:mov rax, qword ptr [rbp-0x18]
+ [tid:1057729] reg:rax
+ [tid:1057729] ins:mov rsi, rcx
+ [tid:1057729] reg:rsi
+ [tid:1057729] ins:mov rdi, rax
+ [tid:1057729] reg:rdi
+ [tid:1057729] ins:push rbp
+ [tid:1057729] reg:rsp
+ [tid:1057729] ins:mov rbp, rsp
+ [tid:1057729] reg:rbp
+ [tid:1057729] ins:sub rsp, 0x30
+ [tid:1057729] reg:rsp
+ [tid:1057729] ins:mov rax, qword ptr [rbp-0x20]
+ [tid:1057729] reg:rax
+ [tid:1057729] ins:sub rax, qword ptr [rbp-0x18]
+ [tid:1057729] reg:rax
+ [tid:1057729] ins:sar rax, 0x2
+ [tid:1057729] reg:rax
+ [tid:1057729] ins:cmp qword ptr [rbp-0x8], 0x0
+ [tid:1057729] reg:rflags
+ [tid:1057729] ins:mov rax, qword ptr [rbp-0x8]
+ [tid:1057729] reg:rax
+ [tid:1057729] ins:lea rdx, ptr [rax*4]
+ [tid:1057729] reg:rdx
+ [tid:1057729] ins:mov rcx, qword ptr [rbp-0x18]
+ [tid:1057729] reg:rcx
+ [tid:1057729] ins:mov rax, qword ptr [rbp-0x28]
+ [tid:1057729] reg:rax
+ [tid:1057729] ins:mov rsi, rcx
+ [tid:1057729] reg:rsi
+ [tid:1057729] ins:mov rdi, rax
+ [tid:1057729] reg:rdi
+ [tid:1057729] ins:mov rax, qword ptr [rbp-0x8]
+ [tid:1057729] reg:rax
+ [tid:1057729] ins:lea rdx, ptr [rax*4]
+ [tid:1057729] reg:rdx
+ [tid:1057729] ins:mov rax, qword ptr [rbp-0x28]
+ [tid:1057729] reg:rax
+ [tid:1057729] ins:add rax, rdx
+ [tid:1057729] reg:rax
+ [tid:1057729] ins:leave 
+ [tid:1057729] reg:rsp
+ [tid:1057729] ins:leave 
+ [tid:1057729] reg:rsp
+ [tid:1057729] ins:mov rdx, rax
+ [tid:1057729] reg:rdx
+ [tid:1057729] ins:lea rax, ptr [rbp-0x28]
+ [tid:1057729] reg:rax
+ [tid:1057729] ins:mov rsi, rdx
+ [tid:1057729] reg:rsi
+ [tid:1057729] ins:mov rdi, rax
+ [tid:1057729] reg:rdi
+ [tid:1057729] ins:push rbp
+ [tid:1057729] reg:rsp
+ [tid:1057729] ins:mov rbp, rsp
+ [tid:1057729] reg:rbp
+ [tid:1057729] ins:mov rax, qword ptr [rbp-0x10]
+ [tid:1057729] reg:rax
+ [tid:1057729] ins:pop rbp
+ [tid:1057729] reg:rbp
+ [tid:1057729] ins:add rsp, 0x20
+ [tid:1057729] reg:rsp
+ [tid:1057729] ins:pop rbx
+ [tid:1057729] reg:rbx
+ [tid:1057729] ins:pop r12
+ [tid:1057729] reg:r12
+ [tid:1057729] ins:pop rbp
+ [tid:1057729] reg:rsp
+ [tid:1057729] ins:add rsp, 0x28
+ [tid:1057729] reg:rsp
+ [tid:1057729] ins:pop rbx
+ [tid:1057729] reg:rsp
+ [tid:1057729] ins:pop rbp
+ [tid:1057729] reg:rsp
+ [tid:1057729] ins:leave 
+ [tid:1057729] reg:rbp
+ [tid:1057729] ins:leave 
+ [tid:1057729] reg:rsp
+ [tid:1057729] ins:leave 
+ [tid:1057729] reg:rsp
+ [tid:1057729] ins:mov rdx, qword ptr [rbp-0x28]
+ [tid:1057729] reg:rdx
+ [tid:1057729] ins:add rsp, 0x38
+ [tid:1057729] reg:rsp
+ [tid:1057729] ins:pop rbx
+ [tid:1057729] reg:rsp
+ [tid:1057729] ins:pop rbp
+ [tid:1057729] reg:rbp
+ [tid:1057729] ins:mov rax, qword ptr [rbp-0x18]
+ [tid:1057729] reg:rax
+ [tid:1057729] ins:xor rax, qword ptr fs:[0x28]
+ [tid:1057729] reg:rax
+ [tid:1057729] ins:add rsp, 0x38
+ [tid:1057729] reg:rsp
+ [tid:1057729] ins:pop rbx
+ [tid:1057729] reg:rsp
+ [tid:1057729] ins:pop rbp
+ [tid:1057729] reg:rbp
+ [tid:1057729] ins:pop rbx
+ [tid:1057729] reg:rsp
+ [tid:1057729] ins:pop rbp
+ [tid:1057729] reg:rbp
+ [tid:1057729] ins:pop rbx
+ [tid:1057729] reg:rsp
+ [tid:1057729] ins:pop rbp
+ [tid:1057729] reg:rsp

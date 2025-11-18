@@ -1,0 +1,1057 @@
+nohup: ignoring input
+timeout: the monitored command dumped core
+fj.sh: line 62: 3898502 Segmentation fault      timeout 120s ../../../pin -t obj-intel64/faultinjection.so -fi_activation activation.log -fioption all -fj_instance $pos -- "$testprog" > output.inject.txt
+timeout: the monitored command dumped core
+fj.sh: line 62: 3901858 Segmentation fault      timeout 120s ../../../pin -t obj-intel64/faultinjection.so -fi_activation activation.log -fioption all -fj_instance $pos -- "$testprog" > output.inject.txt
+timeout: the monitored command dumped core
+fj.sh: line 62: 3904087 Segmentation fault      timeout 120s ../../../pin -t obj-intel64/faultinjection.so -fi_activation activation.log -fioption all -fj_instance $pos -- "$testprog" > output.inject.txt
+timeout: the monitored command dumped core
+timeout: the monitored command dumped core
+fj.sh: line 62: 3912362 Bus error               timeout 120s ../../../pin -t obj-intel64/faultinjection.so -fi_activation activation.log -fioption all -fj_instance $pos -- "$testprog" > output.inject.txt
+timeout: the monitored command dumped core
+fj.sh: line 62: 3912859 Segmentation fault      timeout 120s ../../../pin -t obj-intel64/faultinjection.so -fi_activation activation.log -fioption all -fj_instance $pos -- "$testprog" > output.inject.txt
+timeout: the monitored command dumped core
+fj.sh: line 62: 3913207 Segmentation fault      timeout 120s ../../../pin -t obj-intel64/faultinjection.so -fi_activation activation.log -fioption all -fj_instance $pos -- "$testprog" > output.inject.txt
+timeout: the monitored command dumped core
+fj.sh: line 62: 3916357 Segmentation fault      timeout 120s ../../../pin -t obj-intel64/faultinjection.so -fi_activation activation.log -fioption all -fj_instance $pos -- "$testprog" > output.inject.txt
+timeout: the monitored command dumped core
+fj.sh: line 62: 3917054 Segmentation fault      timeout 120s ../../../pin -t obj-intel64/faultinjection.so -fi_activation activation.log -fioption all -fj_instance $pos -- "$testprog" > output.inject.txt
+timeout: the monitored command dumped core
+fj.sh: line 62: 3918384 Segmentation fault      timeout 120s ../../../pin -t obj-intel64/faultinjection.so -fi_activation activation.log -fioption all -fj_instance $pos -- "$testprog" > output.inject.txt
+timeout: the monitored command dumped core
+fj.sh: line 62: 3918646 Segmentation fault      timeout 120s ../../../pin -t obj-intel64/faultinjection.so -fi_activation activation.log -fioption all -fj_instance $pos -- "$testprog" > output.inject.txt
+timeout: the monitored command dumped core
+fj.sh: line 62: 3918876 Segmentation fault      timeout 120s ../../../pin -t obj-intel64/faultinjection.so -fi_activation activation.log -fioption all -fj_instance $pos -- "$testprog" > output.inject.txt
+timeout: the monitored command dumped core
+fj.sh: line 62: 3919999 Segmentation fault      timeout 120s ../../../pin -t obj-intel64/faultinjection.so -fi_activation activation.log -fioption all -fj_instance $pos -- "$testprog" > output.inject.txt
+timeout: the monitored command dumped core
+fj.sh: line 62: 3921337 Bus error               timeout 120s ../../../pin -t obj-intel64/faultinjection.so -fi_activation activation.log -fioption all -fj_instance $pos -- "$testprog" > output.inject.txt
+timeout: the monitored command dumped core
+fj.sh: line 62: 3924627 Segmentation fault      timeout 120s ../../../pin -t obj-intel64/faultinjection.so -fi_activation activation.log -fioption all -fj_instance $pos -- "$testprog" > output.inject.txt
+timeout: the monitored command dumped core
+fj.sh: line 62: 3928673 Segmentation fault      timeout 120s ../../../pin -t obj-intel64/faultinjection.so -fi_activation activation.log -fioption all -fj_instance $pos -- "$testprog" > output.inject.txt
+timeout: the monitored command dumped core
+fj.sh: line 62: 3929814 Segmentation fault      timeout 120s ../../../pin -t obj-intel64/faultinjection.so -fi_activation activation.log -fioption all -fj_instance $pos -- "$testprog" > output.inject.txt
+timeout: the monitored command dumped core
+fj.sh: line 62: 3933549 Segmentation fault      timeout 120s ../../../pin -t obj-intel64/faultinjection.so -fi_activation activation.log -fioption all -fj_instance $pos -- "$testprog" > output.inject.txt
+timeout: the monitored command dumped core
+fj.sh: line 62: 3938893 Segmentation fault      timeout 120s ../../../pin -t obj-intel64/faultinjection.so -fi_activation activation.log -fioption all -fj_instance $pos -- "$testprog" > output.inject.txt
+timeout: the monitored command dumped core
+fj.sh: line 62: 3943893 Bus error               timeout 120s ../../../pin -t obj-intel64/faultinjection.so -fi_activation activation.log -fioption all -fj_instance $pos -- "$testprog" > output.inject.txt
+timeout: the monitored command dumped core
+fj.sh: line 62: 3944708 Segmentation fault      timeout 120s ../../../pin -t obj-intel64/faultinjection.so -fi_activation activation.log -fioption all -fj_instance $pos -- "$testprog" > output.inject.txt
+timeout: the monitored command dumped core
+fj.sh: line 62: 3944936 Segmentation fault      timeout 120s ../../../pin -t obj-intel64/faultinjection.so -fi_activation activation.log -fioption all -fj_instance $pos -- "$testprog" > output.inject.txt
+timeout: the monitored command dumped core
+fj.sh: line 62: 3945267 Bus error               timeout 120s ../../../pin -t obj-intel64/faultinjection.so -fi_activation activation.log -fioption all -fj_instance $pos -- "$testprog" > output.inject.txt
+timeout: the monitored command dumped core
+fj.sh: line 62: 3945723 Segmentation fault      timeout 120s ../../../pin -t obj-intel64/faultinjection.so -fi_activation activation.log -fioption all -fj_instance $pos -- "$testprog" > output.inject.txt
+timeout: the monitored command dumped core
+fj.sh: line 62: 3947875 Segmentation fault      timeout 120s ../../../pin -t obj-intel64/faultinjection.so -fi_activation activation.log -fioption all -fj_instance $pos -- "$testprog" > output.inject.txt
+timeout: the monitored command dumped core
+fj.sh: line 62: 3949411 Segmentation fault      timeout 120s ../../../pin -t obj-intel64/faultinjection.so -fi_activation activation.log -fioption all -fj_instance $pos -- "$testprog" > output.inject.txt
+timeout: the monitored command dumped core
+fj.sh: line 62: 3949641 Segmentation fault      timeout 120s ../../../pin -t obj-intel64/faultinjection.so -fi_activation activation.log -fioption all -fj_instance $pos -- "$testprog" > output.inject.txt
+timeout: the monitored command dumped core
+fj.sh: line 62: 3951445 Segmentation fault      timeout 120s ../../../pin -t obj-intel64/faultinjection.so -fi_activation activation.log -fioption all -fj_instance $pos -- "$testprog" > output.inject.txt
+timeout: the monitored command dumped core
+fj.sh: line 62: 3957719 Segmentation fault      timeout 120s ../../../pin -t obj-intel64/faultinjection.so -fi_activation activation.log -fioption all -fj_instance $pos -- "$testprog" > output.inject.txt
+timeout: the monitored command dumped core
+fj.sh: line 62: 3960654 Segmentation fault      timeout 120s ../../../pin -t obj-intel64/faultinjection.so -fi_activation activation.log -fioption all -fj_instance $pos -- "$testprog" > output.inject.txt
+timeout: the monitored command dumped core
+fj.sh: line 62: 3961155 Segmentation fault      timeout 120s ../../../pin -t obj-intel64/faultinjection.so -fi_activation activation.log -fioption all -fj_instance $pos -- "$testprog" > output.inject.txt
+timeout: the monitored command dumped core
+fj.sh: line 62: 3962179 Segmentation fault      timeout 120s ../../../pin -t obj-intel64/faultinjection.so -fi_activation activation.log -fioption all -fj_instance $pos -- "$testprog" > output.inject.txt
+timeout: the monitored command dumped core
+fj.sh: line 62: 3966405 Segmentation fault      timeout 120s ../../../pin -t obj-intel64/faultinjection.so -fi_activation activation.log -fioption all -fj_instance $pos -- "$testprog" > output.inject.txt
+timeout: the monitored command dumped core
+fj.sh: line 62: 3969647 Segmentation fault      timeout 120s ../../../pin -t obj-intel64/faultinjection.so -fi_activation activation.log -fioption all -fj_instance $pos -- "$testprog" > output.inject.txt
+timeout: the monitored command dumped core
+fj.sh: line 62: 3969860 Segmentation fault      timeout 120s ../../../pin -t obj-intel64/faultinjection.so -fi_activation activation.log -fioption all -fj_instance $pos -- "$testprog" > output.inject.txt
+timeout: the monitored command dumped core
+fj.sh: line 62: 3971355 Segmentation fault      timeout 120s ../../../pin -t obj-intel64/faultinjection.so -fi_activation activation.log -fioption all -fj_instance $pos -- "$testprog" > output.inject.txt
+timeout: the monitored command dumped core
+fj.sh: line 62: 3972171 Bus error               timeout 120s ../../../pin -t obj-intel64/faultinjection.so -fi_activation activation.log -fioption all -fj_instance $pos -- "$testprog" > output.inject.txt
+timeout: the monitored command dumped core
+fj.sh: line 62: 3972511 Segmentation fault      timeout 120s ../../../pin -t obj-intel64/faultinjection.so -fi_activation activation.log -fioption all -fj_instance $pos -- "$testprog" > output.inject.txt
+timeout: the monitored command dumped core
+fj.sh: line 62: 3973136 Segmentation fault      timeout 120s ../../../pin -t obj-intel64/faultinjection.so -fi_activation activation.log -fioption all -fj_instance $pos -- "$testprog" > output.inject.txt
+timeout: the monitored command dumped core
+fj.sh: line 62: 3977081 Segmentation fault      timeout 120s ../../../pin -t obj-intel64/faultinjection.so -fi_activation activation.log -fioption all -fj_instance $pos -- "$testprog" > output.inject.txt
+timeout: the monitored command dumped core
+fj.sh: line 62: 3982013 Segmentation fault      timeout 120s ../../../pin -t obj-intel64/faultinjection.so -fi_activation activation.log -fioption all -fj_instance $pos -- "$testprog" > output.inject.txt
+timeout: the monitored command dumped core
+fj.sh: line 62: 3984995 Segmentation fault      timeout 120s ../../../pin -t obj-intel64/faultinjection.so -fi_activation activation.log -fioption all -fj_instance $pos -- "$testprog" > output.inject.txt
+timeout: the monitored command dumped core
+timeout: the monitored command dumped core
+fj.sh: line 62: 3986434 Bus error               timeout 120s ../../../pin -t obj-intel64/faultinjection.so -fi_activation activation.log -fioption all -fj_instance $pos -- "$testprog" > output.inject.txt
+timeout: the monitored command dumped core
+fj.sh: line 62: 3988720 Bus error               timeout 120s ../../../pin -t obj-intel64/faultinjection.so -fi_activation activation.log -fioption all -fj_instance $pos -- "$testprog" > output.inject.txt
+timeout: the monitored command dumped core
+fj.sh: line 62: 3990727 Segmentation fault      timeout 120s ../../../pin -t obj-intel64/faultinjection.so -fi_activation activation.log -fioption all -fj_instance $pos -- "$testprog" > output.inject.txt
+timeout: the monitored command dumped core
+fj.sh: line 62: 3990989 Segmentation fault      timeout 120s ../../../pin -t obj-intel64/faultinjection.so -fi_activation activation.log -fioption all -fj_instance $pos -- "$testprog" > output.inject.txt
+timeout: the monitored command dumped core
+fj.sh: line 62: 3993350 Segmentation fault      timeout 120s ../../../pin -t obj-intel64/faultinjection.so -fi_activation activation.log -fioption all -fj_instance $pos -- "$testprog" > output.inject.txt
+timeout: the monitored command dumped core
+fj.sh: line 62: 3993514 Segmentation fault      timeout 120s ../../../pin -t obj-intel64/faultinjection.so -fi_activation activation.log -fioption all -fj_instance $pos -- "$testprog" > output.inject.txt
+timeout: the monitored command dumped core
+fj.sh: line 62: 3993751 Segmentation fault      timeout 120s ../../../pin -t obj-intel64/faultinjection.so -fi_activation activation.log -fioption all -fj_instance $pos -- "$testprog" > output.inject.txt
+timeout: the monitored command dumped core
+fj.sh: line 62: 3994168 Segmentation fault      timeout 120s ../../../pin -t obj-intel64/faultinjection.so -fi_activation activation.log -fioption all -fj_instance $pos -- "$testprog" > output.inject.txt
+*** stack smashing detected ***: terminated
+timeout: the monitored command dumped core
+fj.sh: line 62: 3996855 Aborted                 timeout 120s ../../../pin -t obj-intel64/faultinjection.so -fi_activation activation.log -fioption all -fj_instance $pos -- "$testprog" > output.inject.txt
+timeout: the monitored command dumped core
+fj.sh: line 62: 3997852 Segmentation fault      timeout 120s ../../../pin -t obj-intel64/faultinjection.so -fi_activation activation.log -fioption all -fj_instance $pos -- "$testprog" > output.inject.txt
+timeout: the monitored command dumped core
+fj.sh: line 62: 3998816 Segmentation fault      timeout 120s ../../../pin -t obj-intel64/faultinjection.so -fi_activation activation.log -fioption all -fj_instance $pos -- "$testprog" > output.inject.txt
+timeout: the monitored command dumped core
+fj.sh: line 62: 3999371 Segmentation fault      timeout 120s ../../../pin -t obj-intel64/faultinjection.so -fi_activation activation.log -fioption all -fj_instance $pos -- "$testprog" > output.inject.txt
+timeout: the monitored command dumped core
+fj.sh: line 62: 4000701 Bus error               timeout 120s ../../../pin -t obj-intel64/faultinjection.so -fi_activation activation.log -fioption all -fj_instance $pos -- "$testprog" > output.inject.txt
+timeout: the monitored command dumped core
+fj.sh: line 62: 4003039 Segmentation fault      timeout 120s ../../../pin -t obj-intel64/faultinjection.so -fi_activation activation.log -fioption all -fj_instance $pos -- "$testprog" > output.inject.txt
+timeout: the monitored command dumped core
+fj.sh: line 62: 4004453 Segmentation fault      timeout 120s ../../../pin -t obj-intel64/faultinjection.so -fi_activation activation.log -fioption all -fj_instance $pos -- "$testprog" > output.inject.txt
+timeout: the monitored command dumped core
+fj.sh: line 62: 4005323 Segmentation fault      timeout 120s ../../../pin -t obj-intel64/faultinjection.so -fi_activation activation.log -fioption all -fj_instance $pos -- "$testprog" > output.inject.txt
+timeout: the monitored command dumped core
+fj.sh: line 62: 4008192 Bus error               timeout 120s ../../../pin -t obj-intel64/faultinjection.so -fi_activation activation.log -fioption all -fj_instance $pos -- "$testprog" > output.inject.txt
+timeout: the monitored command dumped core
+fj.sh: line 62: 4008701 Segmentation fault      timeout 120s ../../../pin -t obj-intel64/faultinjection.so -fi_activation activation.log -fioption all -fj_instance $pos -- "$testprog" > output.inject.txt
+timeout: the monitored command dumped core
+fj.sh: line 62: 4009659 Segmentation fault      timeout 120s ../../../pin -t obj-intel64/faultinjection.so -fi_activation activation.log -fioption all -fj_instance $pos -- "$testprog" > output.inject.txt
+timeout: the monitored command dumped core
+fj.sh: line 62: 4011003 Segmentation fault      timeout 120s ../../../pin -t obj-intel64/faultinjection.so -fi_activation activation.log -fioption all -fj_instance $pos -- "$testprog" > output.inject.txt
+timeout: the monitored command dumped core
+fj.sh: line 62: 4011392 Segmentation fault      timeout 120s ../../../pin -t obj-intel64/faultinjection.so -fi_activation activation.log -fioption all -fj_instance $pos -- "$testprog" > output.inject.txt
+timeout: the monitored command dumped core
+fj.sh: line 62: 4015135 Bus error               timeout 120s ../../../pin -t obj-intel64/faultinjection.so -fi_activation activation.log -fioption all -fj_instance $pos -- "$testprog" > output.inject.txt
+timeout: the monitored command dumped core
+fj.sh: line 62: 4019144 Segmentation fault      timeout 120s ../../../pin -t obj-intel64/faultinjection.so -fi_activation activation.log -fioption all -fj_instance $pos -- "$testprog" > output.inject.txt
+timeout: the monitored command dumped core
+fj.sh: line 62: 4023541 Segmentation fault      timeout 120s ../../../pin -t obj-intel64/faultinjection.so -fi_activation activation.log -fioption all -fj_instance $pos -- "$testprog" > output.inject.txt
+timeout: the monitored command dumped core
+fj.sh: line 62: 4024093 Segmentation fault      timeout 120s ../../../pin -t obj-intel64/faultinjection.so -fi_activation activation.log -fioption all -fj_instance $pos -- "$testprog" > output.inject.txt
+timeout: the monitored command dumped core
+fj.sh: line 62: 4028911 Segmentation fault      timeout 120s ../../../pin -t obj-intel64/faultinjection.so -fi_activation activation.log -fioption all -fj_instance $pos -- "$testprog" > output.inject.txt
+timeout: the monitored command dumped core
+fj.sh: line 62: 4029989 Segmentation fault      timeout 120s ../../../pin -t obj-intel64/faultinjection.so -fi_activation activation.log -fioption all -fj_instance $pos -- "$testprog" > output.inject.txt
+timeout: the monitored command dumped core
+fj.sh: line 62: 4030436 Bus error               timeout 120s ../../../pin -t obj-intel64/faultinjection.so -fi_activation activation.log -fioption all -fj_instance $pos -- "$testprog" > output.inject.txt
+timeout: the monitored command dumped core
+fj.sh: line 62: 4031246 Segmentation fault      timeout 120s ../../../pin -t obj-intel64/faultinjection.so -fi_activation activation.log -fioption all -fj_instance $pos -- "$testprog" > output.inject.txt
+timeout: the monitored command dumped core
+fj.sh: line 62: 4035445 Segmentation fault      timeout 120s ../../../pin -t obj-intel64/faultinjection.so -fi_activation activation.log -fioption all -fj_instance $pos -- "$testprog" > output.inject.txt
+timeout: the monitored command dumped core
+fj.sh: line 62: 4037163 Segmentation fault      timeout 120s ../../../pin -t obj-intel64/faultinjection.so -fi_activation activation.log -fioption all -fj_instance $pos -- "$testprog" > output.inject.txt
+timeout: the monitored command dumped core
+fj.sh: line 62: 4052739 Segmentation fault      timeout 120s ../../../pin -t obj-intel64/faultinjection.so -fi_activation activation.log -fioption all -fj_instance $pos -- "$testprog" > output.inject.txt
+timeout: the monitored command dumped core
+fj.sh: line 62: 4053115 Bus error               timeout 120s ../../../pin -t obj-intel64/faultinjection.so -fi_activation activation.log -fioption all -fj_instance $pos -- "$testprog" > output.inject.txt
+timeout: the monitored command dumped core
+fj.sh: line 62: 4053586 Segmentation fault      timeout 120s ../../../pin -t obj-intel64/faultinjection.so -fi_activation activation.log -fioption all -fj_instance $pos -- "$testprog" > output.inject.txt
+timeout: the monitored command dumped core
+fj.sh: line 62: 4055422 Segmentation fault      timeout 120s ../../../pin -t obj-intel64/faultinjection.so -fi_activation activation.log -fioption all -fj_instance $pos -- "$testprog" > output.inject.txt
+timeout: the monitored command dumped core
+timeout: the monitored command dumped core
+fj.sh: line 62: 4058967 Segmentation fault      timeout 120s ../../../pin -t obj-intel64/faultinjection.so -fi_activation activation.log -fioption all -fj_instance $pos -- "$testprog" > output.inject.txt
+timeout: the monitored command dumped core
+fj.sh: line 62: 4064342 Segmentation fault      timeout 120s ../../../pin -t obj-intel64/faultinjection.so -fi_activation activation.log -fioption all -fj_instance $pos -- "$testprog" > output.inject.txt
+timeout: the monitored command dumped core
+fj.sh: line 62: 4066019 Segmentation fault      timeout 120s ../../../pin -t obj-intel64/faultinjection.so -fi_activation activation.log -fioption all -fj_instance $pos -- "$testprog" > output.inject.txt
+timeout: the monitored command dumped core
+fj.sh: line 62: 4066551 Segmentation fault      timeout 120s ../../../pin -t obj-intel64/faultinjection.so -fi_activation activation.log -fioption all -fj_instance $pos -- "$testprog" > output.inject.txt
+timeout: the monitored command dumped core
+fj.sh: line 62: 4067649 Segmentation fault      timeout 120s ../../../pin -t obj-intel64/faultinjection.so -fi_activation activation.log -fioption all -fj_instance $pos -- "$testprog" > output.inject.txt
+timeout: the monitored command dumped core
+fj.sh: line 62: 4070907 Bus error               timeout 120s ../../../pin -t obj-intel64/faultinjection.so -fi_activation activation.log -fioption all -fj_instance $pos -- "$testprog" > output.inject.txt
+timeout: the monitored command dumped core
+fj.sh: line 62: 4088488 Segmentation fault      timeout 120s ../../../pin -t obj-intel64/faultinjection.so -fi_activation activation.log -fioption all -fj_instance $pos -- "$testprog" > output.inject.txt
+timeout: the monitored command dumped core
+fj.sh: line 62: 4090014 Segmentation fault      timeout 120s ../../../pin -t obj-intel64/faultinjection.so -fi_activation activation.log -fioption all -fj_instance $pos -- "$testprog" > output.inject.txt
+timeout: the monitored command dumped core
+fj.sh: line 62: 4090598 Segmentation fault      timeout 120s ../../../pin -t obj-intel64/faultinjection.so -fi_activation activation.log -fioption all -fj_instance $pos -- "$testprog" > output.inject.txt
+timeout: the monitored command dumped core
+fj.sh: line 62: 4091220 Segmentation fault      timeout 120s ../../../pin -t obj-intel64/faultinjection.so -fi_activation activation.log -fioption all -fj_instance $pos -- "$testprog" > output.inject.txt
+timeout: the monitored command dumped core
+fj.sh: line 62: 4099947 Segmentation fault      timeout 120s ../../../pin -t obj-intel64/faultinjection.so -fi_activation activation.log -fioption all -fj_instance $pos -- "$testprog" > output.inject.txt
+timeout: the monitored command dumped core
+fj.sh: line 62: 4105814 Segmentation fault      timeout 120s ../../../pin -t obj-intel64/faultinjection.so -fi_activation activation.log -fioption all -fj_instance $pos -- "$testprog" > output.inject.txt
+timeout: the monitored command dumped core
+fj.sh: line 62: 4106082 Segmentation fault      timeout 120s ../../../pin -t obj-intel64/faultinjection.so -fi_activation activation.log -fioption all -fj_instance $pos -- "$testprog" > output.inject.txt
+timeout: the monitored command dumped core
+fj.sh: line 62: 4106290 Segmentation fault      timeout 120s ../../../pin -t obj-intel64/faultinjection.so -fi_activation activation.log -fioption all -fj_instance $pos -- "$testprog" > output.inject.txt
+timeout: the monitored command dumped core
+timeout: the monitored command dumped core
+fj.sh: line 62: 4109637 Bus error               timeout 120s ../../../pin -t obj-intel64/faultinjection.so -fi_activation activation.log -fioption all -fj_instance $pos -- "$testprog" > output.inject.txt
+timeout: the monitored command dumped core
+fj.sh: line 62: 4118077 Segmentation fault      timeout 120s ../../../pin -t obj-intel64/faultinjection.so -fi_activation activation.log -fioption all -fj_instance $pos -- "$testprog" > output.inject.txt
+timeout: the monitored command dumped core
+fj.sh: line 62: 4119427 Bus error               timeout 120s ../../../pin -t obj-intel64/faultinjection.so -fi_activation activation.log -fioption all -fj_instance $pos -- "$testprog" > output.inject.txt
+timeout: the monitored command dumped core
+fj.sh: line 62: 4119598 Segmentation fault      timeout 120s ../../../pin -t obj-intel64/faultinjection.so -fi_activation activation.log -fioption all -fj_instance $pos -- "$testprog" > output.inject.txt
+*** stack smashing detected ***: terminated
+timeout: the monitored command dumped core
+fj.sh: line 62: 4119923 Aborted                 timeout 120s ../../../pin -t obj-intel64/faultinjection.so -fi_activation activation.log -fioption all -fj_instance $pos -- "$testprog" > output.inject.txt
+timeout: the monitored command dumped core
+fj.sh: line 62: 4120362 Segmentation fault      timeout 120s ../../../pin -t obj-intel64/faultinjection.so -fi_activation activation.log -fioption all -fj_instance $pos -- "$testprog" > output.inject.txt
+timeout: the monitored command dumped core
+fj.sh: line 62: 4125692 Segmentation fault      timeout 120s ../../../pin -t obj-intel64/faultinjection.so -fi_activation activation.log -fioption all -fj_instance $pos -- "$testprog" > output.inject.txt
+timeout: the monitored command dumped core
+fj.sh: line 62: 4125833 Segmentation fault      timeout 120s ../../../pin -t obj-intel64/faultinjection.so -fi_activation activation.log -fioption all -fj_instance $pos -- "$testprog" > output.inject.txt
+timeout: the monitored command dumped core
+fj.sh: line 62: 4127362 Segmentation fault      timeout 120s ../../../pin -t obj-intel64/faultinjection.so -fi_activation activation.log -fioption all -fj_instance $pos -- "$testprog" > output.inject.txt
+timeout: the monitored command dumped core
+fj.sh: line 62: 4127994 Segmentation fault      timeout 120s ../../../pin -t obj-intel64/faultinjection.so -fi_activation activation.log -fioption all -fj_instance $pos -- "$testprog" > output.inject.txt
+timeout: the monitored command dumped core
+fj.sh: line 62: 4128734 Segmentation fault      timeout 120s ../../../pin -t obj-intel64/faultinjection.so -fi_activation activation.log -fioption all -fj_instance $pos -- "$testprog" > output.inject.txt
+timeout: the monitored command dumped core
+fj.sh: line 62: 4129301 Segmentation fault      timeout 120s ../../../pin -t obj-intel64/faultinjection.so -fi_activation activation.log -fioption all -fj_instance $pos -- "$testprog" > output.inject.txt
+timeout: the monitored command dumped core
+fj.sh: line 62: 4130612 Segmentation fault      timeout 120s ../../../pin -t obj-intel64/faultinjection.so -fi_activation activation.log -fioption all -fj_instance $pos -- "$testprog" > output.inject.txt
+timeout: the monitored command dumped core
+fj.sh: line 62: 4133374 Segmentation fault      timeout 120s ../../../pin -t obj-intel64/faultinjection.so -fi_activation activation.log -fioption all -fj_instance $pos -- "$testprog" > output.inject.txt
+timeout: the monitored command dumped core
+fj.sh: line 62: 4134996 Segmentation fault      timeout 120s ../../../pin -t obj-intel64/faultinjection.so -fi_activation activation.log -fioption all -fj_instance $pos -- "$testprog" > output.inject.txt
+timeout: the monitored command dumped core
+fj.sh: line 62: 4140604 Segmentation fault      timeout 120s ../../../pin -t obj-intel64/faultinjection.so -fi_activation activation.log -fioption all -fj_instance $pos -- "$testprog" > output.inject.txt
+timeout: the monitored command dumped core
+fj.sh: line 62: 4140832 Segmentation fault      timeout 120s ../../../pin -t obj-intel64/faultinjection.so -fi_activation activation.log -fioption all -fj_instance $pos -- "$testprog" > output.inject.txt
+timeout: the monitored command dumped core
+fj.sh: line 62: 4142555 Segmentation fault      timeout 120s ../../../pin -t obj-intel64/faultinjection.so -fi_activation activation.log -fioption all -fj_instance $pos -- "$testprog" > output.inject.txt
+timeout: the monitored command dumped core
+fj.sh: line 62: 4144501 Segmentation fault      timeout 120s ../../../pin -t obj-intel64/faultinjection.so -fi_activation activation.log -fioption all -fj_instance $pos -- "$testprog" > output.inject.txt
+timeout: the monitored command dumped core
+fj.sh: line 62: 4145007 Segmentation fault      timeout 120s ../../../pin -t obj-intel64/faultinjection.so -fi_activation activation.log -fioption all -fj_instance $pos -- "$testprog" > output.inject.txt
+timeout: the monitored command dumped core
+fj.sh: line 62: 4145431 Segmentation fault      timeout 120s ../../../pin -t obj-intel64/faultinjection.so -fi_activation activation.log -fioption all -fj_instance $pos -- "$testprog" > output.inject.txt
+timeout: the monitored command dumped core
+fj.sh: line 62: 4146189 Segmentation fault      timeout 120s ../../../pin -t obj-intel64/faultinjection.so -fi_activation activation.log -fioption all -fj_instance $pos -- "$testprog" > output.inject.txt
+timeout: the monitored command dumped core
+fj.sh: line 62: 4146404 Segmentation fault      timeout 120s ../../../pin -t obj-intel64/faultinjection.so -fi_activation activation.log -fioption all -fj_instance $pos -- "$testprog" > output.inject.txt
+timeout: the monitored command dumped core
+fj.sh: line 62: 4147547 Segmentation fault      timeout 120s ../../../pin -t obj-intel64/faultinjection.so -fi_activation activation.log -fioption all -fj_instance $pos -- "$testprog" > output.inject.txt
+timeout: the monitored command dumped core
+fj.sh: line 62: 4147651 Segmentation fault      timeout 120s ../../../pin -t obj-intel64/faultinjection.so -fi_activation activation.log -fioption all -fj_instance $pos -- "$testprog" > output.inject.txt
+timeout: the monitored command dumped core
+fj.sh: line 62: 4148468 Segmentation fault      timeout 120s ../../../pin -t obj-intel64/faultinjection.so -fi_activation activation.log -fioption all -fj_instance $pos -- "$testprog" > output.inject.txt
+timeout: the monitored command dumped core
+fj.sh: line 62: 4153279 Segmentation fault      timeout 120s ../../../pin -t obj-intel64/faultinjection.so -fi_activation activation.log -fioption all -fj_instance $pos -- "$testprog" > output.inject.txt
+timeout: the monitored command dumped core
+fj.sh: line 62: 4158309 Segmentation fault      timeout 120s ../../../pin -t obj-intel64/faultinjection.so -fi_activation activation.log -fioption all -fj_instance $pos -- "$testprog" > output.inject.txt
+timeout: the monitored command dumped core
+fj.sh: line 62: 4161132 Bus error               timeout 120s ../../../pin -t obj-intel64/faultinjection.so -fi_activation activation.log -fioption all -fj_instance $pos -- "$testprog" > output.inject.txt
+timeout: the monitored command dumped core
+fj.sh: line 62: 4161890 Segmentation fault      timeout 120s ../../../pin -t obj-intel64/faultinjection.so -fi_activation activation.log -fioption all -fj_instance $pos -- "$testprog" > output.inject.txt
+timeout: the monitored command dumped core
+fj.sh: line 62: 4162661 Segmentation fault      timeout 120s ../../../pin -t obj-intel64/faultinjection.so -fi_activation activation.log -fioption all -fj_instance $pos -- "$testprog" > output.inject.txt
+timeout: the monitored command dumped core
+fj.sh: line 62: 4163974 Segmentation fault      timeout 120s ../../../pin -t obj-intel64/faultinjection.so -fi_activation activation.log -fioption all -fj_instance $pos -- "$testprog" > output.inject.txt
+timeout: the monitored command dumped core
+fj.sh: line 62: 4165266 Segmentation fault      timeout 120s ../../../pin -t obj-intel64/faultinjection.so -fi_activation activation.log -fioption all -fj_instance $pos -- "$testprog" > output.inject.txt
+timeout: the monitored command dumped core
+fj.sh: line 62: 4170377 Segmentation fault      timeout 120s ../../../pin -t obj-intel64/faultinjection.so -fi_activation activation.log -fioption all -fj_instance $pos -- "$testprog" > output.inject.txt
+timeout: the monitored command dumped core
+fj.sh: line 62: 4176082 Segmentation fault      timeout 120s ../../../pin -t obj-intel64/faultinjection.so -fi_activation activation.log -fioption all -fj_instance $pos -- "$testprog" > output.inject.txt
+timeout: the monitored command dumped core
+fj.sh: line 62: 4176599 Segmentation fault      timeout 120s ../../../pin -t obj-intel64/faultinjection.so -fi_activation activation.log -fioption all -fj_instance $pos -- "$testprog" > output.inject.txt
+timeout: the monitored command dumped core
+fj.sh: line 62: 4177002 Segmentation fault      timeout 120s ../../../pin -t obj-intel64/faultinjection.so -fi_activation activation.log -fioption all -fj_instance $pos -- "$testprog" > output.inject.txt
+timeout: the monitored command dumped core
+timeout: the monitored command dumped core
+fj.sh: line 62: 4181887 Segmentation fault      timeout 120s ../../../pin -t obj-intel64/faultinjection.so -fi_activation activation.log -fioption all -fj_instance $pos -- "$testprog" > output.inject.txt
+timeout: the monitored command dumped core
+fj.sh: line 62: 4183132 Segmentation fault      timeout 120s ../../../pin -t obj-intel64/faultinjection.so -fi_activation activation.log -fioption all -fj_instance $pos -- "$testprog" > output.inject.txt
+timeout: the monitored command dumped core
+fj.sh: line 62: 4184705 Bus error               timeout 120s ../../../pin -t obj-intel64/faultinjection.so -fi_activation activation.log -fioption all -fj_instance $pos -- "$testprog" > output.inject.txt
+timeout: the monitored command dumped core
+fj.sh: line 62: 4185067 Segmentation fault      timeout 120s ../../../pin -t obj-intel64/faultinjection.so -fi_activation activation.log -fioption all -fj_instance $pos -- "$testprog" > output.inject.txt
+timeout: the monitored command dumped core
+fj.sh: line 62: 4189772 Segmentation fault      timeout 120s ../../../pin -t obj-intel64/faultinjection.so -fi_activation activation.log -fioption all -fj_instance $pos -- "$testprog" > output.inject.txt
+timeout: the monitored command dumped core
+fj.sh: line 62: 4192949 Bus error               timeout 120s ../../../pin -t obj-intel64/faultinjection.so -fi_activation activation.log -fioption all -fj_instance $pos -- "$testprog" > output.inject.txt
+timeout: the monitored command dumped core
+fj.sh: line 62:   781 Bus error               timeout 120s ../../../pin -t obj-intel64/faultinjection.so -fi_activation activation.log -fioption all -fj_instance $pos -- "$testprog" > output.inject.txt
+timeout: the monitored command dumped core
+fj.sh: line 62:  3955 Segmentation fault      timeout 120s ../../../pin -t obj-intel64/faultinjection.so -fi_activation activation.log -fioption all -fj_instance $pos -- "$testprog" > output.inject.txt
+timeout: the monitored command dumped core
+fj.sh: line 62:  5339 Segmentation fault      timeout 120s ../../../pin -t obj-intel64/faultinjection.so -fi_activation activation.log -fioption all -fj_instance $pos -- "$testprog" > output.inject.txt
+timeout: the monitored command dumped core
+fj.sh: line 62:  7644 Segmentation fault      timeout 120s ../../../pin -t obj-intel64/faultinjection.so -fi_activation activation.log -fioption all -fj_instance $pos -- "$testprog" > output.inject.txt
+timeout: the monitored command dumped core
+fj.sh: line 62:  8899 Bus error               timeout 120s ../../../pin -t obj-intel64/faultinjection.so -fi_activation activation.log -fioption all -fj_instance $pos -- "$testprog" > output.inject.txt
+timeout: the monitored command dumped core
+fj.sh: line 62: 10220 Bus error               timeout 120s ../../../pin -t obj-intel64/faultinjection.so -fi_activation activation.log -fioption all -fj_instance $pos -- "$testprog" > output.inject.txt
+timeout: the monitored command dumped core
+fj.sh: line 62: 12290 Segmentation fault      timeout 120s ../../../pin -t obj-intel64/faultinjection.so -fi_activation activation.log -fioption all -fj_instance $pos -- "$testprog" > output.inject.txt
+timeout: the monitored command dumped core
+fj.sh: line 62: 14824 Segmentation fault      timeout 120s ../../../pin -t obj-intel64/faultinjection.so -fi_activation activation.log -fioption all -fj_instance $pos -- "$testprog" > output.inject.txt
+timeout: the monitored command dumped core
+fj.sh: line 62: 15499 Bus error               timeout 120s ../../../pin -t obj-intel64/faultinjection.so -fi_activation activation.log -fioption all -fj_instance $pos -- "$testprog" > output.inject.txt
+timeout: the monitored command dumped core
+fj.sh: line 62: 15797 Segmentation fault      timeout 120s ../../../pin -t obj-intel64/faultinjection.so -fi_activation activation.log -fioption all -fj_instance $pos -- "$testprog" > output.inject.txt
+timeout: the monitored command dumped core
+fj.sh: line 62: 17196 Segmentation fault      timeout 120s ../../../pin -t obj-intel64/faultinjection.so -fi_activation activation.log -fioption all -fj_instance $pos -- "$testprog" > output.inject.txt
+timeout: the monitored command dumped core
+fj.sh: line 62: 17513 Segmentation fault      timeout 120s ../../../pin -t obj-intel64/faultinjection.so -fi_activation activation.log -fioption all -fj_instance $pos -- "$testprog" > output.inject.txt
+timeout: the monitored command dumped core
+fj.sh: line 62: 19551 Segmentation fault      timeout 120s ../../../pin -t obj-intel64/faultinjection.so -fi_activation activation.log -fioption all -fj_instance $pos -- "$testprog" > output.inject.txt
+timeout: the monitored command dumped core
+fj.sh: line 62: 20149 Segmentation fault      timeout 120s ../../../pin -t obj-intel64/faultinjection.so -fi_activation activation.log -fioption all -fj_instance $pos -- "$testprog" > output.inject.txt
+timeout: the monitored command dumped core
+fj.sh: line 62: 20726 Segmentation fault      timeout 120s ../../../pin -t obj-intel64/faultinjection.so -fi_activation activation.log -fioption all -fj_instance $pos -- "$testprog" > output.inject.txt
+timeout: the monitored command dumped core
+timeout: the monitored command dumped core
+fj.sh: line 62: 22697 Segmentation fault      timeout 120s ../../../pin -t obj-intel64/faultinjection.so -fi_activation activation.log -fioption all -fj_instance $pos -- "$testprog" > output.inject.txt
+timeout: the monitored command dumped core
+fj.sh: line 62: 29927 Segmentation fault      timeout 120s ../../../pin -t obj-intel64/faultinjection.so -fi_activation activation.log -fioption all -fj_instance $pos -- "$testprog" > output.inject.txt
+timeout: the monitored command dumped core
+fj.sh: line 62: 30046 Segmentation fault      timeout 120s ../../../pin -t obj-intel64/faultinjection.so -fi_activation activation.log -fioption all -fj_instance $pos -- "$testprog" > output.inject.txt
+timeout: the monitored command dumped core
+fj.sh: line 62: 32184 Segmentation fault      timeout 120s ../../../pin -t obj-intel64/faultinjection.so -fi_activation activation.log -fioption all -fj_instance $pos -- "$testprog" > output.inject.txt
+timeout: the monitored command dumped core
+fj.sh: line 62: 32588 Segmentation fault      timeout 120s ../../../pin -t obj-intel64/faultinjection.so -fi_activation activation.log -fioption all -fj_instance $pos -- "$testprog" > output.inject.txt
+timeout: the monitored command dumped core
+timeout: the monitored command dumped core
+fj.sh: line 62: 36275 Segmentation fault      timeout 120s ../../../pin -t obj-intel64/faultinjection.so -fi_activation activation.log -fioption all -fj_instance $pos -- "$testprog" > output.inject.txt
+timeout: the monitored command dumped core
+fj.sh: line 62: 36631 Bus error               timeout 120s ../../../pin -t obj-intel64/faultinjection.so -fi_activation activation.log -fioption all -fj_instance $pos -- "$testprog" > output.inject.txt
+timeout: the monitored command dumped core
+fj.sh: line 62: 36748 Bus error               timeout 120s ../../../pin -t obj-intel64/faultinjection.so -fi_activation activation.log -fioption all -fj_instance $pos -- "$testprog" > output.inject.txt
+timeout: the monitored command dumped core
+fj.sh: line 62: 39545 Bus error               timeout 120s ../../../pin -t obj-intel64/faultinjection.so -fi_activation activation.log -fioption all -fj_instance $pos -- "$testprog" > output.inject.txt
+timeout: the monitored command dumped core
+fj.sh: line 62: 40565 Bus error               timeout 120s ../../../pin -t obj-intel64/faultinjection.so -fi_activation activation.log -fioption all -fj_instance $pos -- "$testprog" > output.inject.txt
+timeout: the monitored command dumped core
+fj.sh: line 62: 41887 Segmentation fault      timeout 120s ../../../pin -t obj-intel64/faultinjection.so -fi_activation activation.log -fioption all -fj_instance $pos -- "$testprog" > output.inject.txt
+timeout: the monitored command dumped core
+fj.sh: line 62: 43124 Segmentation fault      timeout 120s ../../../pin -t obj-intel64/faultinjection.so -fi_activation activation.log -fioption all -fj_instance $pos -- "$testprog" > output.inject.txt
+timeout: the monitored command dumped core
+fj.sh: line 62: 43646 Segmentation fault      timeout 120s ../../../pin -t obj-intel64/faultinjection.so -fi_activation activation.log -fioption all -fj_instance $pos -- "$testprog" > output.inject.txt
+timeout: the monitored command dumped core
+fj.sh: line 62: 44827 Bus error               timeout 120s ../../../pin -t obj-intel64/faultinjection.so -fi_activation activation.log -fioption all -fj_instance $pos -- "$testprog" > output.inject.txt
+timeout: the monitored command dumped core
+fj.sh: line 62: 50572 Bus error               timeout 120s ../../../pin -t obj-intel64/faultinjection.so -fi_activation activation.log -fioption all -fj_instance $pos -- "$testprog" > output.inject.txt
+timeout: the monitored command dumped core
+fj.sh: line 62: 51621 Segmentation fault      timeout 120s ../../../pin -t obj-intel64/faultinjection.so -fi_activation activation.log -fioption all -fj_instance $pos -- "$testprog" > output.inject.txt
+timeout: the monitored command dumped core
+fj.sh: line 62: 51925 Segmentation fault      timeout 120s ../../../pin -t obj-intel64/faultinjection.so -fi_activation activation.log -fioption all -fj_instance $pos -- "$testprog" > output.inject.txt
+timeout: the monitored command dumped core
+fj.sh: line 62: 52095 Segmentation fault      timeout 120s ../../../pin -t obj-intel64/faultinjection.so -fi_activation activation.log -fioption all -fj_instance $pos -- "$testprog" > output.inject.txt
+timeout: the monitored command dumped core
+fj.sh: line 62: 52114 Segmentation fault      timeout 120s ../../../pin -t obj-intel64/faultinjection.so -fi_activation activation.log -fioption all -fj_instance $pos -- "$testprog" > output.inject.txt
+timeout: the monitored command dumped core
+fj.sh: line 62: 54268 Segmentation fault      timeout 120s ../../../pin -t obj-intel64/faultinjection.so -fi_activation activation.log -fioption all -fj_instance $pos -- "$testprog" > output.inject.txt
+timeout: the monitored command dumped core
+fj.sh: line 62: 55358 Illegal instruction     timeout 120s ../../../pin -t obj-intel64/faultinjection.so -fi_activation activation.log -fioption all -fj_instance $pos -- "$testprog" > output.inject.txt
+timeout: the monitored command dumped core
+fj.sh: line 62: 55603 Segmentation fault      timeout 120s ../../../pin -t obj-intel64/faultinjection.so -fi_activation activation.log -fioption all -fj_instance $pos -- "$testprog" > output.inject.txt
+timeout: the monitored command dumped core
+fj.sh: line 62: 58650 Segmentation fault      timeout 120s ../../../pin -t obj-intel64/faultinjection.so -fi_activation activation.log -fioption all -fj_instance $pos -- "$testprog" > output.inject.txt
+timeout: the monitored command dumped core
+fj.sh: line 62: 60754 Segmentation fault      timeout 120s ../../../pin -t obj-intel64/faultinjection.so -fi_activation activation.log -fioption all -fj_instance $pos -- "$testprog" > output.inject.txt
+*** stack smashing detected ***: terminated
+timeout: the monitored command dumped core
+fj.sh: line 62: 61948 Aborted                 timeout 120s ../../../pin -t obj-intel64/faultinjection.so -fi_activation activation.log -fioption all -fj_instance $pos -- "$testprog" > output.inject.txt
+timeout: the monitored command dumped core
+fj.sh: line 62: 62593 Segmentation fault      timeout 120s ../../../pin -t obj-intel64/faultinjection.so -fi_activation activation.log -fioption all -fj_instance $pos -- "$testprog" > output.inject.txt
+timeout: the monitored command dumped core
+fj.sh: line 62: 66208 Segmentation fault      timeout 120s ../../../pin -t obj-intel64/faultinjection.so -fi_activation activation.log -fioption all -fj_instance $pos -- "$testprog" > output.inject.txt
+timeout: the monitored command dumped core
+fj.sh: line 62: 70835 Segmentation fault      timeout 120s ../../../pin -t obj-intel64/faultinjection.so -fi_activation activation.log -fioption all -fj_instance $pos -- "$testprog" > output.inject.txt
+timeout: the monitored command dumped core
+fj.sh: line 62: 74159 Segmentation fault      timeout 120s ../../../pin -t obj-intel64/faultinjection.so -fi_activation activation.log -fioption all -fj_instance $pos -- "$testprog" > output.inject.txt
+timeout: the monitored command dumped core
+fj.sh: line 62: 77514 Segmentation fault      timeout 120s ../../../pin -t obj-intel64/faultinjection.so -fi_activation activation.log -fioption all -fj_instance $pos -- "$testprog" > output.inject.txt
+timeout: the monitored command dumped core
+fj.sh: line 62: 83747 Bus error               timeout 120s ../../../pin -t obj-intel64/faultinjection.so -fi_activation activation.log -fioption all -fj_instance $pos -- "$testprog" > output.inject.txt
+timeout: the monitored command dumped core
+fj.sh: line 62: 88238 Segmentation fault      timeout 120s ../../../pin -t obj-intel64/faultinjection.so -fi_activation activation.log -fioption all -fj_instance $pos -- "$testprog" > output.inject.txt
+timeout: the monitored command dumped core
+fj.sh: line 62: 89667 Segmentation fault      timeout 120s ../../../pin -t obj-intel64/faultinjection.so -fi_activation activation.log -fioption all -fj_instance $pos -- "$testprog" > output.inject.txt
+timeout: the monitored command dumped core
+fj.sh: line 62: 91665 Segmentation fault      timeout 120s ../../../pin -t obj-intel64/faultinjection.so -fi_activation activation.log -fioption all -fj_instance $pos -- "$testprog" > output.inject.txt
+timeout: the monitored command dumped core
+fj.sh: line 62: 92926 Segmentation fault      timeout 120s ../../../pin -t obj-intel64/faultinjection.so -fi_activation activation.log -fioption all -fj_instance $pos -- "$testprog" > output.inject.txt
+timeout: the monitored command dumped core
+fj.sh: line 62: 93689 Segmentation fault      timeout 120s ../../../pin -t obj-intel64/faultinjection.so -fi_activation activation.log -fioption all -fj_instance $pos -- "$testprog" > output.inject.txt
+timeout: the monitored command dumped core
+fj.sh: line 62: 94020 Segmentation fault      timeout 120s ../../../pin -t obj-intel64/faultinjection.so -fi_activation activation.log -fioption all -fj_instance $pos -- "$testprog" > output.inject.txt
+timeout: the monitored command dumped core
+fj.sh: line 62: 94351 Segmentation fault      timeout 120s ../../../pin -t obj-intel64/faultinjection.so -fi_activation activation.log -fioption all -fj_instance $pos -- "$testprog" > output.inject.txt
+timeout: the monitored command dumped core
+fj.sh: line 62: 94891 Segmentation fault      timeout 120s ../../../pin -t obj-intel64/faultinjection.so -fi_activation activation.log -fioption all -fj_instance $pos -- "$testprog" > output.inject.txt
+timeout: the monitored command dumped core
+fj.sh: line 62: 95897 Segmentation fault      timeout 120s ../../../pin -t obj-intel64/faultinjection.so -fi_activation activation.log -fioption all -fj_instance $pos -- "$testprog" > output.inject.txt
+timeout: the monitored command dumped core
+fj.sh: line 62: 96562 Segmentation fault      timeout 120s ../../../pin -t obj-intel64/faultinjection.so -fi_activation activation.log -fioption all -fj_instance $pos -- "$testprog" > output.inject.txt
+timeout: the monitored command dumped core
+fj.sh: line 62: 102467 Segmentation fault      timeout 120s ../../../pin -t obj-intel64/faultinjection.so -fi_activation activation.log -fioption all -fj_instance $pos -- "$testprog" > output.inject.txt
+timeout: the monitored command dumped core
+fj.sh: line 62: 106378 Segmentation fault      timeout 120s ../../../pin -t obj-intel64/faultinjection.so -fi_activation activation.log -fioption all -fj_instance $pos -- "$testprog" > output.inject.txt
+*** stack smashing detected ***: terminated
+timeout: the monitored command dumped core
+fj.sh: line 62: 107351 Segmentation fault      timeout 120s ../../../pin -t obj-intel64/faultinjection.so -fi_activation activation.log -fioption all -fj_instance $pos -- "$testprog" > output.inject.txt
+timeout: the monitored command dumped core
+fj.sh: line 62: 108621 Segmentation fault      timeout 120s ../../../pin -t obj-intel64/faultinjection.so -fi_activation activation.log -fioption all -fj_instance $pos -- "$testprog" > output.inject.txt
+timeout: the monitored command dumped core
+fj.sh: line 62: 109338 Segmentation fault      timeout 120s ../../../pin -t obj-intel64/faultinjection.so -fi_activation activation.log -fioption all -fj_instance $pos -- "$testprog" > output.inject.txt
+timeout: the monitored command dumped core
+fj.sh: line 62: 112630 Segmentation fault      timeout 120s ../../../pin -t obj-intel64/faultinjection.so -fi_activation activation.log -fioption all -fj_instance $pos -- "$testprog" > output.inject.txt
+timeout: the monitored command dumped core
+fj.sh: line 62: 113104 Segmentation fault      timeout 120s ../../../pin -t obj-intel64/faultinjection.so -fi_activation activation.log -fioption all -fj_instance $pos -- "$testprog" > output.inject.txt
+timeout: the monitored command dumped core
+fj.sh: line 62: 113347 Segmentation fault      timeout 120s ../../../pin -t obj-intel64/faultinjection.so -fi_activation activation.log -fioption all -fj_instance $pos -- "$testprog" > output.inject.txt
+timeout: the monitored command dumped core
+fj.sh: line 62: 114453 Bus error               timeout 120s ../../../pin -t obj-intel64/faultinjection.so -fi_activation activation.log -fioption all -fj_instance $pos -- "$testprog" > output.inject.txt
+timeout: the monitored command dumped core
+fj.sh: line 62: 115626 Segmentation fault      timeout 120s ../../../pin -t obj-intel64/faultinjection.so -fi_activation activation.log -fioption all -fj_instance $pos -- "$testprog" > output.inject.txt
+timeout: the monitored command dumped core
+fj.sh: line 62: 117487 Segmentation fault      timeout 120s ../../../pin -t obj-intel64/faultinjection.so -fi_activation activation.log -fioption all -fj_instance $pos -- "$testprog" > output.inject.txt
+timeout: the monitored command dumped core
+fj.sh: line 62: 119505 Segmentation fault      timeout 120s ../../../pin -t obj-intel64/faultinjection.so -fi_activation activation.log -fioption all -fj_instance $pos -- "$testprog" > output.inject.txt
+timeout: the monitored command dumped core
+fj.sh: line 62: 124011 Bus error               timeout 120s ../../../pin -t obj-intel64/faultinjection.so -fi_activation activation.log -fioption all -fj_instance $pos -- "$testprog" > output.inject.txt
+timeout: the monitored command dumped core
+fj.sh: line 62: 127664 Segmentation fault      timeout 120s ../../../pin -t obj-intel64/faultinjection.so -fi_activation activation.log -fioption all -fj_instance $pos -- "$testprog" > output.inject.txt
+timeout: the monitored command dumped core
+fj.sh: line 62: 130739 Segmentation fault      timeout 120s ../../../pin -t obj-intel64/faultinjection.so -fi_activation activation.log -fioption all -fj_instance $pos -- "$testprog" > output.inject.txt
+timeout: the monitored command dumped core
+fj.sh: line 62: 132902 Segmentation fault      timeout 120s ../../../pin -t obj-intel64/faultinjection.so -fi_activation activation.log -fioption all -fj_instance $pos -- "$testprog" > output.inject.txt
+timeout: the monitored command dumped core
+fj.sh: line 62: 140819 Segmentation fault      timeout 120s ../../../pin -t obj-intel64/faultinjection.so -fi_activation activation.log -fioption all -fj_instance $pos -- "$testprog" > output.inject.txt
+timeout: the monitored command dumped core
+fj.sh: line 62: 141242 Segmentation fault      timeout 120s ../../../pin -t obj-intel64/faultinjection.so -fi_activation activation.log -fioption all -fj_instance $pos -- "$testprog" > output.inject.txt
+*** stack smashing detected ***: terminated
+timeout: the monitored command dumped core
+fj.sh: line 62: 142283 Aborted                 timeout 120s ../../../pin -t obj-intel64/faultinjection.so -fi_activation activation.log -fioption all -fj_instance $pos -- "$testprog" > output.inject.txt
+timeout: the monitored command dumped core
+fj.sh: line 62: 142543 Segmentation fault      timeout 120s ../../../pin -t obj-intel64/faultinjection.so -fi_activation activation.log -fioption all -fj_instance $pos -- "$testprog" > output.inject.txt
+timeout: the monitored command dumped core
+fj.sh: line 62: 145877 Segmentation fault      timeout 120s ../../../pin -t obj-intel64/faultinjection.so -fi_activation activation.log -fioption all -fj_instance $pos -- "$testprog" > output.inject.txt
+timeout: the monitored command dumped core
+fj.sh: line 62: 146367 Illegal instruction     timeout 120s ../../../pin -t obj-intel64/faultinjection.so -fi_activation activation.log -fioption all -fj_instance $pos -- "$testprog" > output.inject.txt
+timeout: the monitored command dumped core
+fj.sh: line 62: 146572 Segmentation fault      timeout 120s ../../../pin -t obj-intel64/faultinjection.so -fi_activation activation.log -fioption all -fj_instance $pos -- "$testprog" > output.inject.txt
+timeout: the monitored command dumped core
+fj.sh: line 62: 146735 Segmentation fault      timeout 120s ../../../pin -t obj-intel64/faultinjection.so -fi_activation activation.log -fioption all -fj_instance $pos -- "$testprog" > output.inject.txt
+timeout: the monitored command dumped core
+fj.sh: line 62: 147866 Segmentation fault      timeout 120s ../../../pin -t obj-intel64/faultinjection.so -fi_activation activation.log -fioption all -fj_instance $pos -- "$testprog" > output.inject.txt
+timeout: the monitored command dumped core
+fj.sh: line 62: 149245 Bus error               timeout 120s ../../../pin -t obj-intel64/faultinjection.so -fi_activation activation.log -fioption all -fj_instance $pos -- "$testprog" > output.inject.txt
+timeout: the monitored command dumped core
+fj.sh: line 62: 149738 Segmentation fault      timeout 120s ../../../pin -t obj-intel64/faultinjection.so -fi_activation activation.log -fioption all -fj_instance $pos -- "$testprog" > output.inject.txt
+timeout: the monitored command dumped core
+fj.sh: line 62: 151984 Segmentation fault      timeout 120s ../../../pin -t obj-intel64/faultinjection.so -fi_activation activation.log -fioption all -fj_instance $pos -- "$testprog" > output.inject.txt
+timeout: the monitored command dumped core
+fj.sh: line 62: 153216 Segmentation fault      timeout 120s ../../../pin -t obj-intel64/faultinjection.so -fi_activation activation.log -fioption all -fj_instance $pos -- "$testprog" > output.inject.txt
+timeout: the monitored command dumped core
+fj.sh: line 62: 154192 Segmentation fault      timeout 120s ../../../pin -t obj-intel64/faultinjection.so -fi_activation activation.log -fioption all -fj_instance $pos -- "$testprog" > output.inject.txt
+timeout: the monitored command dumped core
+fj.sh: line 62: 158006 Segmentation fault      timeout 120s ../../../pin -t obj-intel64/faultinjection.so -fi_activation activation.log -fioption all -fj_instance $pos -- "$testprog" > output.inject.txt
+timeout: the monitored command dumped core
+fj.sh: line 62: 160265 Segmentation fault      timeout 120s ../../../pin -t obj-intel64/faultinjection.so -fi_activation activation.log -fioption all -fj_instance $pos -- "$testprog" > output.inject.txt
+timeout: the monitored command dumped core
+fj.sh: line 62: 167291 Segmentation fault      timeout 120s ../../../pin -t obj-intel64/faultinjection.so -fi_activation activation.log -fioption all -fj_instance $pos -- "$testprog" > output.inject.txt
+timeout: the monitored command dumped core
+fj.sh: line 62: 168571 Segmentation fault      timeout 120s ../../../pin -t obj-intel64/faultinjection.so -fi_activation activation.log -fioption all -fj_instance $pos -- "$testprog" > output.inject.txt
+timeout: the monitored command dumped core
+fj.sh: line 62: 172440 Segmentation fault      timeout 120s ../../../pin -t obj-intel64/faultinjection.so -fi_activation activation.log -fioption all -fj_instance $pos -- "$testprog" > output.inject.txt
+timeout: the monitored command dumped core
+fj.sh: line 62: 173651 Segmentation fault      timeout 120s ../../../pin -t obj-intel64/faultinjection.so -fi_activation activation.log -fioption all -fj_instance $pos -- "$testprog" > output.inject.txt
+timeout: the monitored command dumped core
+fj.sh: line 62: 175318 Segmentation fault      timeout 120s ../../../pin -t obj-intel64/faultinjection.so -fi_activation activation.log -fioption all -fj_instance $pos -- "$testprog" > output.inject.txt
+timeout: the monitored command dumped core
+fj.sh: line 62: 177267 Bus error               timeout 120s ../../../pin -t obj-intel64/faultinjection.so -fi_activation activation.log -fioption all -fj_instance $pos -- "$testprog" > output.inject.txt
+timeout: the monitored command dumped core
+fj.sh: line 62: 178824 Segmentation fault      timeout 120s ../../../pin -t obj-intel64/faultinjection.so -fi_activation activation.log -fioption all -fj_instance $pos -- "$testprog" > output.inject.txt
+timeout: the monitored command dumped core
+fj.sh: line 62: 180092 Segmentation fault      timeout 120s ../../../pin -t obj-intel64/faultinjection.so -fi_activation activation.log -fioption all -fj_instance $pos -- "$testprog" > output.inject.txt
+timeout: the monitored command dumped core
+fj.sh: line 62: 180215 Segmentation fault      timeout 120s ../../../pin -t obj-intel64/faultinjection.so -fi_activation activation.log -fioption all -fj_instance $pos -- "$testprog" > output.inject.txt
+timeout: the monitored command dumped core
+timeout: the monitored command dumped core
+fj.sh: line 62: 186620 Floating point exceptiontimeout 120s ../../../pin -t obj-intel64/faultinjection.so -fi_activation activation.log -fioption all -fj_instance $pos -- "$testprog" > output.inject.txt
+timeout: the monitored command dumped core
+fj.sh: line 62: 187755 Segmentation fault      timeout 120s ../../../pin -t obj-intel64/faultinjection.so -fi_activation activation.log -fioption all -fj_instance $pos -- "$testprog" > output.inject.txt
+timeout: the monitored command dumped core
+fj.sh: line 62: 189191 Segmentation fault      timeout 120s ../../../pin -t obj-intel64/faultinjection.so -fi_activation activation.log -fioption all -fj_instance $pos -- "$testprog" > output.inject.txt
+timeout: the monitored command dumped core
+fj.sh: line 62: 190171 Segmentation fault      timeout 120s ../../../pin -t obj-intel64/faultinjection.so -fi_activation activation.log -fioption all -fj_instance $pos -- "$testprog" > output.inject.txt
+timeout: the monitored command dumped core
+fj.sh: line 62: 191118 Segmentation fault      timeout 120s ../../../pin -t obj-intel64/faultinjection.so -fi_activation activation.log -fioption all -fj_instance $pos -- "$testprog" > output.inject.txt
+timeout: the monitored command dumped core
+fj.sh: line 62: 192378 Segmentation fault      timeout 120s ../../../pin -t obj-intel64/faultinjection.so -fi_activation activation.log -fioption all -fj_instance $pos -- "$testprog" > output.inject.txt
+timeout: the monitored command dumped core
+fj.sh: line 62: 192753 Segmentation fault      timeout 120s ../../../pin -t obj-intel64/faultinjection.so -fi_activation activation.log -fioption all -fj_instance $pos -- "$testprog" > output.inject.txt
+timeout: the monitored command dumped core
+fj.sh: line 62: 193266 Floating point exceptiontimeout 120s ../../../pin -t obj-intel64/faultinjection.so -fi_activation activation.log -fioption all -fj_instance $pos -- "$testprog" > output.inject.txt
+timeout: the monitored command dumped core
+fj.sh: line 62: 193593 Segmentation fault      timeout 120s ../../../pin -t obj-intel64/faultinjection.so -fi_activation activation.log -fioption all -fj_instance $pos -- "$testprog" > output.inject.txt
+timeout: the monitored command dumped core
+fj.sh: line 62: 193782 Segmentation fault      timeout 120s ../../../pin -t obj-intel64/faultinjection.so -fi_activation activation.log -fioption all -fj_instance $pos -- "$testprog" > output.inject.txt
+*** stack smashing detected ***: terminated
+timeout: the monitored command dumped core
+fj.sh: line 62: 195031 Aborted                 timeout 120s ../../../pin -t obj-intel64/faultinjection.so -fi_activation activation.log -fioption all -fj_instance $pos -- "$testprog" > output.inject.txt
+timeout: the monitored command dumped core
+fj.sh: line 62: 195241 Floating point exceptiontimeout 120s ../../../pin -t obj-intel64/faultinjection.so -fi_activation activation.log -fioption all -fj_instance $pos -- "$testprog" > output.inject.txt
+timeout: the monitored command dumped core
+fj.sh: line 62: 197116 Segmentation fault      timeout 120s ../../../pin -t obj-intel64/faultinjection.so -fi_activation activation.log -fioption all -fj_instance $pos -- "$testprog" > output.inject.txt
+timeout: the monitored command dumped core
+fj.sh: line 62: 197741 Segmentation fault      timeout 120s ../../../pin -t obj-intel64/faultinjection.so -fi_activation activation.log -fioption all -fj_instance $pos -- "$testprog" > output.inject.txt
+timeout: the monitored command dumped core
+fj.sh: line 62: 200531 Floating point exceptiontimeout 120s ../../../pin -t obj-intel64/faultinjection.so -fi_activation activation.log -fioption all -fj_instance $pos -- "$testprog" > output.inject.txt
+timeout: the monitored command dumped core
+fj.sh: line 62: 200993 Segmentation fault      timeout 120s ../../../pin -t obj-intel64/faultinjection.so -fi_activation activation.log -fioption all -fj_instance $pos -- "$testprog" > output.inject.txt
+timeout: the monitored command dumped core
+fj.sh: line 62: 201345 Segmentation fault      timeout 120s ../../../pin -t obj-intel64/faultinjection.so -fi_activation activation.log -fioption all -fj_instance $pos -- "$testprog" > output.inject.txt
+timeout: the monitored command dumped core
+fj.sh: line 62: 202579 Segmentation fault      timeout 120s ../../../pin -t obj-intel64/faultinjection.so -fi_activation activation.log -fioption all -fj_instance $pos -- "$testprog" > output.inject.txt
+timeout: the monitored command dumped core
+fj.sh: line 62: 203639 Segmentation fault      timeout 120s ../../../pin -t obj-intel64/faultinjection.so -fi_activation activation.log -fioption all -fj_instance $pos -- "$testprog" > output.inject.txt
+timeout: the monitored command dumped core
+fj.sh: line 62: 205828 Segmentation fault      timeout 120s ../../../pin -t obj-intel64/faultinjection.so -fi_activation activation.log -fioption all -fj_instance $pos -- "$testprog" > output.inject.txt
+timeout: the monitored command dumped core
+fj.sh: line 62: 206518 Segmentation fault      timeout 120s ../../../pin -t obj-intel64/faultinjection.so -fi_activation activation.log -fioption all -fj_instance $pos -- "$testprog" > output.inject.txt
+*** stack smashing detected ***: terminated
+timeout: the monitored command dumped core
+fj.sh: line 62: 206989 Segmentation fault      timeout 120s ../../../pin -t obj-intel64/faultinjection.so -fi_activation activation.log -fioption all -fj_instance $pos -- "$testprog" > output.inject.txt
+timeout: the monitored command dumped core
+fj.sh: line 62: 210860 Segmentation fault      timeout 120s ../../../pin -t obj-intel64/faultinjection.so -fi_activation activation.log -fioption all -fj_instance $pos -- "$testprog" > output.inject.txt
+timeout: the monitored command dumped core
+fj.sh: line 62: 211649 Segmentation fault      timeout 120s ../../../pin -t obj-intel64/faultinjection.so -fi_activation activation.log -fioption all -fj_instance $pos -- "$testprog" > output.inject.txt
+timeout: the monitored command dumped core
+fj.sh: line 62: 212118 Bus error               timeout 120s ../../../pin -t obj-intel64/faultinjection.so -fi_activation activation.log -fioption all -fj_instance $pos -- "$testprog" > output.inject.txt
+timeout: the monitored command dumped core
+fj.sh: line 62: 213066 Segmentation fault      timeout 120s ../../../pin -t obj-intel64/faultinjection.so -fi_activation activation.log -fioption all -fj_instance $pos -- "$testprog" > output.inject.txt
+timeout: the monitored command dumped core
+fj.sh: line 62: 213784 Segmentation fault      timeout 120s ../../../pin -t obj-intel64/faultinjection.so -fi_activation activation.log -fioption all -fj_instance $pos -- "$testprog" > output.inject.txt
+timeout: the monitored command dumped core
+fj.sh: line 62: 215551 Bus error               timeout 120s ../../../pin -t obj-intel64/faultinjection.so -fi_activation activation.log -fioption all -fj_instance $pos -- "$testprog" > output.inject.txt
+timeout: the monitored command dumped core
+fj.sh: line 62: 217616 Segmentation fault      timeout 120s ../../../pin -t obj-intel64/faultinjection.so -fi_activation activation.log -fioption all -fj_instance $pos -- "$testprog" > output.inject.txt
+timeout: the monitored command dumped core
+fj.sh: line 62: 221699 Segmentation fault      timeout 120s ../../../pin -t obj-intel64/faultinjection.so -fi_activation activation.log -fioption all -fj_instance $pos -- "$testprog" > output.inject.txt
+timeout: the monitored command dumped core
+fj.sh: line 62: 222981 Segmentation fault      timeout 120s ../../../pin -t obj-intel64/faultinjection.so -fi_activation activation.log -fioption all -fj_instance $pos -- "$testprog" > output.inject.txt
+timeout: the monitored command dumped core
+fj.sh: line 62: 224882 Segmentation fault      timeout 120s ../../../pin -t obj-intel64/faultinjection.so -fi_activation activation.log -fioption all -fj_instance $pos -- "$testprog" > output.inject.txt
+timeout: the monitored command dumped core
+fj.sh: line 62: 227775 Segmentation fault      timeout 120s ../../../pin -t obj-intel64/faultinjection.so -fi_activation activation.log -fioption all -fj_instance $pos -- "$testprog" > output.inject.txt
+timeout: the monitored command dumped core
+fj.sh: line 62: 228793 Segmentation fault      timeout 120s ../../../pin -t obj-intel64/faultinjection.so -fi_activation activation.log -fioption all -fj_instance $pos -- "$testprog" > output.inject.txt
+timeout: the monitored command dumped core
+fj.sh: line 62: 231151 Segmentation fault      timeout 120s ../../../pin -t obj-intel64/faultinjection.so -fi_activation activation.log -fioption all -fj_instance $pos -- "$testprog" > output.inject.txt
+timeout: the monitored command dumped core
+fj.sh: line 62: 238098 Segmentation fault      timeout 120s ../../../pin -t obj-intel64/faultinjection.so -fi_activation activation.log -fioption all -fj_instance $pos -- "$testprog" > output.inject.txt
+timeout: the monitored command dumped core
+fj.sh: line 62: 239387 Segmentation fault      timeout 120s ../../../pin -t obj-intel64/faultinjection.so -fi_activation activation.log -fioption all -fj_instance $pos -- "$testprog" > output.inject.txt
+timeout: the monitored command dumped core
+fj.sh: line 62: 239622 Segmentation fault      timeout 120s ../../../pin -t obj-intel64/faultinjection.so -fi_activation activation.log -fioption all -fj_instance $pos -- "$testprog" > output.inject.txt
+timeout: the monitored command dumped core
+fj.sh: line 62: 239892 Segmentation fault      timeout 120s ../../../pin -t obj-intel64/faultinjection.so -fi_activation activation.log -fioption all -fj_instance $pos -- "$testprog" > output.inject.txt
+timeout: the monitored command dumped core
+fj.sh: line 62: 241249 Segmentation fault      timeout 120s ../../../pin -t obj-intel64/faultinjection.so -fi_activation activation.log -fioption all -fj_instance $pos -- "$testprog" > output.inject.txt
+timeout: the monitored command dumped core
+fj.sh: line 62: 243365 Segmentation fault      timeout 120s ../../../pin -t obj-intel64/faultinjection.so -fi_activation activation.log -fioption all -fj_instance $pos -- "$testprog" > output.inject.txt
+timeout: the monitored command dumped core
+fj.sh: line 62: 249712 Segmentation fault      timeout 120s ../../../pin -t obj-intel64/faultinjection.so -fi_activation activation.log -fioption all -fj_instance $pos -- "$testprog" > output.inject.txt
+timeout: the monitored command dumped core
+fj.sh: line 62: 251317 Segmentation fault      timeout 120s ../../../pin -t obj-intel64/faultinjection.so -fi_activation activation.log -fioption all -fj_instance $pos -- "$testprog" > output.inject.txt
+timeout: the monitored command dumped core
+fj.sh: line 62: 251647 Segmentation fault      timeout 120s ../../../pin -t obj-intel64/faultinjection.so -fi_activation activation.log -fioption all -fj_instance $pos -- "$testprog" > output.inject.txt
+timeout: the monitored command dumped core
+fj.sh: line 62: 252141 Segmentation fault      timeout 120s ../../../pin -t obj-intel64/faultinjection.so -fi_activation activation.log -fioption all -fj_instance $pos -- "$testprog" > output.inject.txt
+timeout: the monitored command dumped core
+fj.sh: line 62: 254688 Segmentation fault      timeout 120s ../../../pin -t obj-intel64/faultinjection.so -fi_activation activation.log -fioption all -fj_instance $pos -- "$testprog" > output.inject.txt
+timeout: the monitored command dumped core
+fj.sh: line 62: 260215 Segmentation fault      timeout 120s ../../../pin -t obj-intel64/faultinjection.so -fi_activation activation.log -fioption all -fj_instance $pos -- "$testprog" > output.inject.txt
+timeout: the monitored command dumped core
+fj.sh: line 62: 261016 Segmentation fault      timeout 120s ../../../pin -t obj-intel64/faultinjection.so -fi_activation activation.log -fioption all -fj_instance $pos -- "$testprog" > output.inject.txt
+timeout: the monitored command dumped core
+fj.sh: line 62: 261263 Segmentation fault      timeout 120s ../../../pin -t obj-intel64/faultinjection.so -fi_activation activation.log -fioption all -fj_instance $pos -- "$testprog" > output.inject.txt
+timeout: the monitored command dumped core
+fj.sh: line 62: 263515 Segmentation fault      timeout 120s ../../../pin -t obj-intel64/faultinjection.so -fi_activation activation.log -fioption all -fj_instance $pos -- "$testprog" > output.inject.txt
+timeout: the monitored command dumped core
+fj.sh: line 62: 263709 Floating point exceptiontimeout 120s ../../../pin -t obj-intel64/faultinjection.so -fi_activation activation.log -fioption all -fj_instance $pos -- "$testprog" > output.inject.txt
+timeout: the monitored command dumped core
+fj.sh: line 62: 265458 Segmentation fault      timeout 120s ../../../pin -t obj-intel64/faultinjection.so -fi_activation activation.log -fioption all -fj_instance $pos -- "$testprog" > output.inject.txt
+timeout: the monitored command dumped core
+fj.sh: line 62: 266111 Segmentation fault      timeout 120s ../../../pin -t obj-intel64/faultinjection.so -fi_activation activation.log -fioption all -fj_instance $pos -- "$testprog" > output.inject.txt
+timeout: the monitored command dumped core
+fj.sh: line 62: 269498 Segmentation fault      timeout 120s ../../../pin -t obj-intel64/faultinjection.so -fi_activation activation.log -fioption all -fj_instance $pos -- "$testprog" > output.inject.txt
+timeout: the monitored command dumped core
+fj.sh: line 62: 299171 Segmentation fault      timeout 120s ../../../pin -t obj-intel64/faultinjection.so -fi_activation activation.log -fioption all -fj_instance $pos -- "$testprog" > output.inject.txt
+timeout: the monitored command dumped core
+fj.sh: line 62: 312151 Bus error               timeout 120s ../../../pin -t obj-intel64/faultinjection.so -fi_activation activation.log -fioption all -fj_instance $pos -- "$testprog" > output.inject.txt
+timeout: the monitored command dumped core
+fj.sh: line 62: 315190 Bus error               timeout 120s ../../../pin -t obj-intel64/faultinjection.so -fi_activation activation.log -fioption all -fj_instance $pos -- "$testprog" > output.inject.txt
+timeout: the monitored command dumped core
+fj.sh: line 62: 320782 Segmentation fault      timeout 120s ../../../pin -t obj-intel64/faultinjection.so -fi_activation activation.log -fioption all -fj_instance $pos -- "$testprog" > output.inject.txt
+timeout: the monitored command dumped core
+fj.sh: line 62: 325082 Bus error               timeout 120s ../../../pin -t obj-intel64/faultinjection.so -fi_activation activation.log -fioption all -fj_instance $pos -- "$testprog" > output.inject.txt
+timeout: the monitored command dumped core
+fj.sh: line 62: 335468 Segmentation fault      timeout 120s ../../../pin -t obj-intel64/faultinjection.so -fi_activation activation.log -fioption all -fj_instance $pos -- "$testprog" > output.inject.txt
+timeout: the monitored command dumped core
+fj.sh: line 62: 337707 Bus error               timeout 120s ../../../pin -t obj-intel64/faultinjection.so -fi_activation activation.log -fioption all -fj_instance $pos -- "$testprog" > output.inject.txt
+timeout: the monitored command dumped core
+fj.sh: line 62: 368246 Bus error               timeout 120s ../../../pin -t obj-intel64/faultinjection.so -fi_activation activation.log -fioption all -fj_instance $pos -- "$testprog" > output.inject.txt
+timeout: the monitored command dumped core
+fj.sh: line 62: 392857 Segmentation fault      timeout 120s ../../../pin -t obj-intel64/faultinjection.so -fi_activation activation.log -fioption all -fj_instance $pos -- "$testprog" > output.inject.txt
+timeout: the monitored command dumped core
+fj.sh: line 62: 394626 Segmentation fault      timeout 120s ../../../pin -t obj-intel64/faultinjection.so -fi_activation activation.log -fioption all -fj_instance $pos -- "$testprog" > output.inject.txt
+timeout: the monitored command dumped core
+fj.sh: line 62: 400230 Segmentation fault      timeout 120s ../../../pin -t obj-intel64/faultinjection.so -fi_activation activation.log -fioption all -fj_instance $pos -- "$testprog" > output.inject.txt
+timeout: the monitored command dumped core
+fj.sh: line 62: 412635 Segmentation fault      timeout 120s ../../../pin -t obj-intel64/faultinjection.so -fi_activation activation.log -fioption all -fj_instance $pos -- "$testprog" > output.inject.txt
+timeout: the monitored command dumped core
+fj.sh: line 62: 516867 Segmentation fault      timeout 120s ../../../pin -t obj-intel64/faultinjection.so -fi_activation activation.log -fioption all -fj_instance $pos -- "$testprog" > output.inject.txt
+timeout: the monitored command dumped core
+fj.sh: line 62: 524897 Segmentation fault      timeout 120s ../../../pin -t obj-intel64/faultinjection.so -fi_activation activation.log -fioption all -fj_instance $pos -- "$testprog" > output.inject.txt
+timeout: the monitored command dumped core
+fj.sh: line 62: 538739 Segmentation fault      timeout 120s ../../../pin -t obj-intel64/faultinjection.so -fi_activation activation.log -fioption all -fj_instance $pos -- "$testprog" > output.inject.txt
+timeout: the monitored command dumped core
+fj.sh: line 62: 540916 Bus error               timeout 120s ../../../pin -t obj-intel64/faultinjection.so -fi_activation activation.log -fioption all -fj_instance $pos -- "$testprog" > output.inject.txt
+timeout: the monitored command dumped core
+fj.sh: line 62: 546546 Bus error               timeout 120s ../../../pin -t obj-intel64/faultinjection.so -fi_activation activation.log -fioption all -fj_instance $pos -- "$testprog" > output.inject.txt
+timeout: the monitored command dumped core
+fj.sh: line 62: 547380 Segmentation fault      timeout 120s ../../../pin -t obj-intel64/faultinjection.so -fi_activation activation.log -fioption all -fj_instance $pos -- "$testprog" > output.inject.txt
+timeout: the monitored command dumped core
+fj.sh: line 62: 548153 Segmentation fault      timeout 120s ../../../pin -t obj-intel64/faultinjection.so -fi_activation activation.log -fioption all -fj_instance $pos -- "$testprog" > output.inject.txt
+timeout: the monitored command dumped core
+fj.sh: line 62: 551484 Segmentation fault      timeout 120s ../../../pin -t obj-intel64/faultinjection.so -fi_activation activation.log -fioption all -fj_instance $pos -- "$testprog" > output.inject.txt
+timeout: the monitored command dumped core
+fj.sh: line 62: 553870 Segmentation fault      timeout 120s ../../../pin -t obj-intel64/faultinjection.so -fi_activation activation.log -fioption all -fj_instance $pos -- "$testprog" > output.inject.txt
+timeout: the monitored command dumped core
+fj.sh: line 62: 555799 Segmentation fault      timeout 120s ../../../pin -t obj-intel64/faultinjection.so -fi_activation activation.log -fioption all -fj_instance $pos -- "$testprog" > output.inject.txt
+timeout: the monitored command dumped core
+fj.sh: line 62: 556535 Segmentation fault      timeout 120s ../../../pin -t obj-intel64/faultinjection.so -fi_activation activation.log -fioption all -fj_instance $pos -- "$testprog" > output.inject.txt
+timeout: the monitored command dumped core
+fj.sh: line 62: 557429 Segmentation fault      timeout 120s ../../../pin -t obj-intel64/faultinjection.so -fi_activation activation.log -fioption all -fj_instance $pos -- "$testprog" > output.inject.txt
+timeout: the monitored command dumped core
+fj.sh: line 62: 558489 Bus error               timeout 120s ../../../pin -t obj-intel64/faultinjection.so -fi_activation activation.log -fioption all -fj_instance $pos -- "$testprog" > output.inject.txt
+timeout: the monitored command dumped core
+fj.sh: line 62: 580072 Segmentation fault      timeout 120s ../../../pin -t obj-intel64/faultinjection.so -fi_activation activation.log -fioption all -fj_instance $pos -- "$testprog" > output.inject.txt
+timeout: the monitored command dumped core
+fj.sh: line 62: 584800 Segmentation fault      timeout 120s ../../../pin -t obj-intel64/faultinjection.so -fi_activation activation.log -fioption all -fj_instance $pos -- "$testprog" > output.inject.txt
+timeout: the monitored command dumped core
+fj.sh: line 62: 585618 Segmentation fault      timeout 120s ../../../pin -t obj-intel64/faultinjection.so -fi_activation activation.log -fioption all -fj_instance $pos -- "$testprog" > output.inject.txt
+timeout: the monitored command dumped core
+fj.sh: line 62: 586560 Segmentation fault      timeout 120s ../../../pin -t obj-intel64/faultinjection.so -fi_activation activation.log -fioption all -fj_instance $pos -- "$testprog" > output.inject.txt
+timeout: the monitored command dumped core
+fj.sh: line 62: 587418 Segmentation fault      timeout 120s ../../../pin -t obj-intel64/faultinjection.so -fi_activation activation.log -fioption all -fj_instance $pos -- "$testprog" > output.inject.txt
+timeout: the monitored command dumped core
+fj.sh: line 62: 593938 Segmentation fault      timeout 120s ../../../pin -t obj-intel64/faultinjection.so -fi_activation activation.log -fioption all -fj_instance $pos -- "$testprog" > output.inject.txt
+timeout: the monitored command dumped core
+fj.sh: line 62: 596443 Segmentation fault      timeout 120s ../../../pin -t obj-intel64/faultinjection.so -fi_activation activation.log -fioption all -fj_instance $pos -- "$testprog" > output.inject.txt
+timeout: the monitored command dumped core
+fj.sh: line 62: 613310 Segmentation fault      timeout 120s ../../../pin -t obj-intel64/faultinjection.so -fi_activation activation.log -fioption all -fj_instance $pos -- "$testprog" > output.inject.txt
+timeout: the monitored command dumped core
+fj.sh: line 62: 617883 Segmentation fault      timeout 120s ../../../pin -t obj-intel64/faultinjection.so -fi_activation activation.log -fioption all -fj_instance $pos -- "$testprog" > output.inject.txt
+timeout: the monitored command dumped core
+fj.sh: line 62: 625180 Segmentation fault      timeout 120s ../../../pin -t obj-intel64/faultinjection.so -fi_activation activation.log -fioption all -fj_instance $pos -- "$testprog" > output.inject.txt
+timeout: the monitored command dumped core
+fj.sh: line 62: 628429 Bus error               timeout 120s ../../../pin -t obj-intel64/faultinjection.so -fi_activation activation.log -fioption all -fj_instance $pos -- "$testprog" > output.inject.txt
+timeout: the monitored command dumped core
+fj.sh: line 62: 636746 Floating point exceptiontimeout 120s ../../../pin -t obj-intel64/faultinjection.so -fi_activation activation.log -fioption all -fj_instance $pos -- "$testprog" > output.inject.txt
+timeout: the monitored command dumped core
+fj.sh: line 62: 643338 Segmentation fault      timeout 120s ../../../pin -t obj-intel64/faultinjection.so -fi_activation activation.log -fioption all -fj_instance $pos -- "$testprog" > output.inject.txt
+timeout: the monitored command dumped core
+fj.sh: line 62: 654208 Segmentation fault      timeout 120s ../../../pin -t obj-intel64/faultinjection.so -fi_activation activation.log -fioption all -fj_instance $pos -- "$testprog" > output.inject.txt
+timeout: the monitored command dumped core
+fj.sh: line 62: 657619 Segmentation fault      timeout 120s ../../../pin -t obj-intel64/faultinjection.so -fi_activation activation.log -fioption all -fj_instance $pos -- "$testprog" > output.inject.txt
+timeout: the monitored command dumped core
+fj.sh: line 62: 666001 Segmentation fault      timeout 120s ../../../pin -t obj-intel64/faultinjection.so -fi_activation activation.log -fioption all -fj_instance $pos -- "$testprog" > output.inject.txt
+timeout: the monitored command dumped core
+fj.sh: line 62: 673615 Segmentation fault      timeout 120s ../../../pin -t obj-intel64/faultinjection.so -fi_activation activation.log -fioption all -fj_instance $pos -- "$testprog" > output.inject.txt
+timeout: the monitored command dumped core
+fj.sh: line 62: 683675 Segmentation fault      timeout 120s ../../../pin -t obj-intel64/faultinjection.so -fi_activation activation.log -fioption all -fj_instance $pos -- "$testprog" > output.inject.txt
+timeout: the monitored command dumped core
+fj.sh: line 62: 706080 Segmentation fault      timeout 120s ../../../pin -t obj-intel64/faultinjection.so -fi_activation activation.log -fioption all -fj_instance $pos -- "$testprog" > output.inject.txt
+timeout: the monitored command dumped core
+fj.sh: line 62: 718000 Segmentation fault      timeout 120s ../../../pin -t obj-intel64/faultinjection.so -fi_activation activation.log -fioption all -fj_instance $pos -- "$testprog" > output.inject.txt
+timeout: the monitored command dumped core
+fj.sh: line 62: 727993 Segmentation fault      timeout 120s ../../../pin -t obj-intel64/faultinjection.so -fi_activation activation.log -fioption all -fj_instance $pos -- "$testprog" > output.inject.txt
+timeout: the monitored command dumped core
+fj.sh: line 62: 736721 Segmentation fault      timeout 120s ../../../pin -t obj-intel64/faultinjection.so -fi_activation activation.log -fioption all -fj_instance $pos -- "$testprog" > output.inject.txt
+timeout: the monitored command dumped core
+fj.sh: line 62: 742164 Segmentation fault      timeout 120s ../../../pin -t obj-intel64/faultinjection.so -fi_activation activation.log -fioption all -fj_instance $pos -- "$testprog" > output.inject.txt
+timeout: the monitored command dumped core
+timeout: the monitored command dumped core
+fj.sh: line 62: 750046 Segmentation fault      timeout 120s ../../../pin -t obj-intel64/faultinjection.so -fi_activation activation.log -fioption all -fj_instance $pos -- "$testprog" > output.inject.txt
+timeout: the monitored command dumped core
+fj.sh: line 62: 757340 Segmentation fault      timeout 120s ../../../pin -t obj-intel64/faultinjection.so -fi_activation activation.log -fioption all -fj_instance $pos -- "$testprog" > output.inject.txt
+timeout: the monitored command dumped core
+fj.sh: line 62: 758905 Segmentation fault      timeout 120s ../../../pin -t obj-intel64/faultinjection.so -fi_activation activation.log -fioption all -fj_instance $pos -- "$testprog" > output.inject.txt
+timeout: the monitored command dumped core
+fj.sh: line 62: 759445 Segmentation fault      timeout 120s ../../../pin -t obj-intel64/faultinjection.so -fi_activation activation.log -fioption all -fj_instance $pos -- "$testprog" > output.inject.txt
+timeout: the monitored command dumped core
+fj.sh: line 62: 760953 Segmentation fault      timeout 120s ../../../pin -t obj-intel64/faultinjection.so -fi_activation activation.log -fioption all -fj_instance $pos -- "$testprog" > output.inject.txt
+timeout: the monitored command dumped core
+fj.sh: line 62: 762115 Segmentation fault      timeout 120s ../../../pin -t obj-intel64/faultinjection.so -fi_activation activation.log -fioption all -fj_instance $pos -- "$testprog" > output.inject.txt
+timeout: the monitored command dumped core
+fj.sh: line 62: 762436 Segmentation fault      timeout 120s ../../../pin -t obj-intel64/faultinjection.so -fi_activation activation.log -fioption all -fj_instance $pos -- "$testprog" > output.inject.txt
+timeout: the monitored command dumped core
+fj.sh: line 62: 766255 Segmentation fault      timeout 120s ../../../pin -t obj-intel64/faultinjection.so -fi_activation activation.log -fioption all -fj_instance $pos -- "$testprog" > output.inject.txt
+timeout: the monitored command dumped core
+fj.sh: line 62: 772396 Segmentation fault      timeout 120s ../../../pin -t obj-intel64/faultinjection.so -fi_activation activation.log -fioption all -fj_instance $pos -- "$testprog" > output.inject.txt
+*** stack smashing detected ***: terminated
+timeout: the monitored command dumped core
+fj.sh: line 62: 775513 Aborted                 timeout 120s ../../../pin -t obj-intel64/faultinjection.so -fi_activation activation.log -fioption all -fj_instance $pos -- "$testprog" > output.inject.txt
+timeout: the monitored command dumped core
+fj.sh: line 62: 776064 Segmentation fault      timeout 120s ../../../pin -t obj-intel64/faultinjection.so -fi_activation activation.log -fioption all -fj_instance $pos -- "$testprog" > output.inject.txt
+timeout: the monitored command dumped core
+fj.sh: line 62: 776499 Segmentation fault      timeout 120s ../../../pin -t obj-intel64/faultinjection.so -fi_activation activation.log -fioption all -fj_instance $pos -- "$testprog" > output.inject.txt
+timeout: the monitored command dumped core
+fj.sh: line 62: 777680 Segmentation fault      timeout 120s ../../../pin -t obj-intel64/faultinjection.so -fi_activation activation.log -fioption all -fj_instance $pos -- "$testprog" > output.inject.txt
+timeout: the monitored command dumped core
+fj.sh: line 62: 785284 Segmentation fault      timeout 120s ../../../pin -t obj-intel64/faultinjection.so -fi_activation activation.log -fioption all -fj_instance $pos -- "$testprog" > output.inject.txt
+timeout: the monitored command dumped core
+fj.sh: line 62: 787557 Bus error               timeout 120s ../../../pin -t obj-intel64/faultinjection.so -fi_activation activation.log -fioption all -fj_instance $pos -- "$testprog" > output.inject.txt
+timeout: the monitored command dumped core
+fj.sh: line 62: 788007 Segmentation fault      timeout 120s ../../../pin -t obj-intel64/faultinjection.so -fi_activation activation.log -fioption all -fj_instance $pos -- "$testprog" > output.inject.txt
+timeout: the monitored command dumped core
+timeout: the monitored command dumped core
+fj.sh: line 62: 791137 Segmentation fault      timeout 120s ../../../pin -t obj-intel64/faultinjection.so -fi_activation activation.log -fioption all -fj_instance $pos -- "$testprog" > output.inject.txt
+timeout: the monitored command dumped core
+fj.sh: line 62: 794189 Segmentation fault      timeout 120s ../../../pin -t obj-intel64/faultinjection.so -fi_activation activation.log -fioption all -fj_instance $pos -- "$testprog" > output.inject.txt
+timeout: the monitored command dumped core
+timeout: the monitored command dumped core
+fj.sh: line 62: 800092 Segmentation fault      timeout 120s ../../../pin -t obj-intel64/faultinjection.so -fi_activation activation.log -fioption all -fj_instance $pos -- "$testprog" > output.inject.txt
+timeout: the monitored command dumped core
+fj.sh: line 62: 804101 Segmentation fault      timeout 120s ../../../pin -t obj-intel64/faultinjection.so -fi_activation activation.log -fioption all -fj_instance $pos -- "$testprog" > output.inject.txt
+timeout: the monitored command dumped core
+fj.sh: line 62: 816183 Segmentation fault      timeout 120s ../../../pin -t obj-intel64/faultinjection.so -fi_activation activation.log -fioption all -fj_instance $pos -- "$testprog" > output.inject.txt
+timeout: the monitored command dumped core
+fj.sh: line 62: 827657 Bus error               timeout 120s ../../../pin -t obj-intel64/faultinjection.so -fi_activation activation.log -fioption all -fj_instance $pos -- "$testprog" > output.inject.txt
+timeout: the monitored command dumped core
+fj.sh: line 62: 833761 Segmentation fault      timeout 120s ../../../pin -t obj-intel64/faultinjection.so -fi_activation activation.log -fioption all -fj_instance $pos -- "$testprog" > output.inject.txt
+timeout: the monitored command dumped core
+fj.sh: line 62: 851080 Bus error               timeout 120s ../../../pin -t obj-intel64/faultinjection.so -fi_activation activation.log -fioption all -fj_instance $pos -- "$testprog" > output.inject.txt
+timeout: the monitored command dumped core
+fj.sh: line 62: 855142 Segmentation fault      timeout 120s ../../../pin -t obj-intel64/faultinjection.so -fi_activation activation.log -fioption all -fj_instance $pos -- "$testprog" > output.inject.txt
+timeout: the monitored command dumped core
+fj.sh: line 62: 862205 Segmentation fault      timeout 120s ../../../pin -t obj-intel64/faultinjection.so -fi_activation activation.log -fioption all -fj_instance $pos -- "$testprog" > output.inject.txt
+timeout: the monitored command dumped core
+fj.sh: line 62: 863916 Segmentation fault      timeout 120s ../../../pin -t obj-intel64/faultinjection.so -fi_activation activation.log -fioption all -fj_instance $pos -- "$testprog" > output.inject.txt
+timeout: the monitored command dumped core
+fj.sh: line 62: 868431 Segmentation fault      timeout 120s ../../../pin -t obj-intel64/faultinjection.so -fi_activation activation.log -fioption all -fj_instance $pos -- "$testprog" > output.inject.txt
+*** stack smashing detected ***: terminated
+timeout: the monitored command dumped core
+fj.sh: line 62: 874441 Aborted                 timeout 120s ../../../pin -t obj-intel64/faultinjection.so -fi_activation activation.log -fioption all -fj_instance $pos -- "$testprog" > output.inject.txt
+timeout: the monitored command dumped core
+fj.sh: line 62: 875152 Segmentation fault      timeout 120s ../../../pin -t obj-intel64/faultinjection.so -fi_activation activation.log -fioption all -fj_instance $pos -- "$testprog" > output.inject.txt
+timeout: the monitored command dumped core
+fj.sh: line 62: 876800 Segmentation fault      timeout 120s ../../../pin -t obj-intel64/faultinjection.so -fi_activation activation.log -fioption all -fj_instance $pos -- "$testprog" > output.inject.txt
+timeout: the monitored command dumped core
+fj.sh: line 62: 880487 Segmentation fault      timeout 120s ../../../pin -t obj-intel64/faultinjection.so -fi_activation activation.log -fioption all -fj_instance $pos -- "$testprog" > output.inject.txt
+timeout: the monitored command dumped core
+fj.sh: line 62: 888063 Segmentation fault      timeout 120s ../../../pin -t obj-intel64/faultinjection.so -fi_activation activation.log -fioption all -fj_instance $pos -- "$testprog" > output.inject.txt
+timeout: the monitored command dumped core
+fj.sh: line 62: 906483 Segmentation fault      timeout 120s ../../../pin -t obj-intel64/faultinjection.so -fi_activation activation.log -fioption all -fj_instance $pos -- "$testprog" > output.inject.txt
+timeout: the monitored command dumped core
+timeout: the monitored command dumped core
+fj.sh: line 62: 926726 Segmentation fault      timeout 120s ../../../pin -t obj-intel64/faultinjection.so -fi_activation activation.log -fioption all -fj_instance $pos -- "$testprog" > output.inject.txt
+timeout: the monitored command dumped core
+fj.sh: line 62: 931160 Segmentation fault      timeout 120s ../../../pin -t obj-intel64/faultinjection.so -fi_activation activation.log -fioption all -fj_instance $pos -- "$testprog" > output.inject.txt
+timeout: the monitored command dumped core
+fj.sh: line 62: 948726 Segmentation fault      timeout 120s ../../../pin -t obj-intel64/faultinjection.so -fi_activation activation.log -fioption all -fj_instance $pos -- "$testprog" > output.inject.txt
+timeout: the monitored command dumped core
+fj.sh: line 62: 956483 Segmentation fault      timeout 120s ../../../pin -t obj-intel64/faultinjection.so -fi_activation activation.log -fioption all -fj_instance $pos -- "$testprog" > output.inject.txt
+timeout: the monitored command dumped core
+fj.sh: line 62: 982308 Segmentation fault      timeout 120s ../../../pin -t obj-intel64/faultinjection.so -fi_activation activation.log -fioption all -fj_instance $pos -- "$testprog" > output.inject.txt
+timeout: the monitored command dumped core
+fj.sh: line 62: 986575 Segmentation fault      timeout 120s ../../../pin -t obj-intel64/faultinjection.so -fi_activation activation.log -fioption all -fj_instance $pos -- "$testprog" > output.inject.txt
+timeout: the monitored command dumped core
+fj.sh: line 62: 997422 Bus error               timeout 120s ../../../pin -t obj-intel64/faultinjection.so -fi_activation activation.log -fioption all -fj_instance $pos -- "$testprog" > output.inject.txt
+timeout: the monitored command dumped core
+fj.sh: line 62: 1006826 Segmentation fault      timeout 120s ../../../pin -t obj-intel64/faultinjection.so -fi_activation activation.log -fioption all -fj_instance $pos -- "$testprog" > output.inject.txt
+timeout: the monitored command dumped core
+fj.sh: line 62: 1018327 Segmentation fault      timeout 120s ../../../pin -t obj-intel64/faultinjection.so -fi_activation activation.log -fioption all -fj_instance $pos -- "$testprog" > output.inject.txt
+timeout: the monitored command dumped core
+fj.sh: line 62: 1023402 Segmentation fault      timeout 120s ../../../pin -t obj-intel64/faultinjection.so -fi_activation activation.log -fioption all -fj_instance $pos -- "$testprog" > output.inject.txt
+timeout: the monitored command dumped core
+fj.sh: line 62: 1029287 Segmentation fault      timeout 120s ../../../pin -t obj-intel64/faultinjection.so -fi_activation activation.log -fioption all -fj_instance $pos -- "$testprog" > output.inject.txt
+timeout: the monitored command dumped core
+fj.sh: line 62: 1043867 Segmentation fault      timeout 120s ../../../pin -t obj-intel64/faultinjection.so -fi_activation activation.log -fioption all -fj_instance $pos -- "$testprog" > output.inject.txt
+timeout: the monitored command dumped core
+fj.sh: line 62: 1044343 Segmentation fault      timeout 120s ../../../pin -t obj-intel64/faultinjection.so -fi_activation activation.log -fioption all -fj_instance $pos -- "$testprog" > output.inject.txt
+timeout: the monitored command dumped core
+fj.sh: line 62: 1049044 Segmentation fault      timeout 120s ../../../pin -t obj-intel64/faultinjection.so -fi_activation activation.log -fioption all -fj_instance $pos -- "$testprog" > output.inject.txt
+timeout: the monitored command dumped core
+fj.sh: line 62: 1054447 Segmentation fault      timeout 120s ../../../pin -t obj-intel64/faultinjection.so -fi_activation activation.log -fioption all -fj_instance $pos -- "$testprog" > output.inject.txt
+timeout: the monitored command dumped core
+fj.sh: line 62: 1059745 Segmentation fault      timeout 120s ../../../pin -t obj-intel64/faultinjection.so -fi_activation activation.log -fioption all -fj_instance $pos -- "$testprog" > output.inject.txt
+timeout: the monitored command dumped core
+fj.sh: line 62: 1066182 Bus error               timeout 120s ../../../pin -t obj-intel64/faultinjection.so -fi_activation activation.log -fioption all -fj_instance $pos -- "$testprog" > output.inject.txt
+*** stack smashing detected ***: terminated
+timeout: the monitored command dumped core
+fj.sh: line 62: 1070775 Segmentation fault      timeout 120s ../../../pin -t obj-intel64/faultinjection.so -fi_activation activation.log -fioption all -fj_instance $pos -- "$testprog" > output.inject.txt
+timeout: the monitored command dumped core
+fj.sh: line 62: 1073387 Segmentation fault      timeout 120s ../../../pin -t obj-intel64/faultinjection.so -fi_activation activation.log -fioption all -fj_instance $pos -- "$testprog" > output.inject.txt
+timeout: the monitored command dumped core
+fj.sh: line 62: 1090149 Segmentation fault      timeout 120s ../../../pin -t obj-intel64/faultinjection.so -fi_activation activation.log -fioption all -fj_instance $pos -- "$testprog" > output.inject.txt
+timeout: the monitored command dumped core
+fj.sh: line 62: 1092448 Bus error               timeout 120s ../../../pin -t obj-intel64/faultinjection.so -fi_activation activation.log -fioption all -fj_instance $pos -- "$testprog" > output.inject.txt
+timeout: the monitored command dumped core
+fj.sh: line 62: 1094370 Segmentation fault      timeout 120s ../../../pin -t obj-intel64/faultinjection.so -fi_activation activation.log -fioption all -fj_instance $pos -- "$testprog" > output.inject.txt
+timeout: the monitored command dumped core
+fj.sh: line 62: 1103506 Segmentation fault      timeout 120s ../../../pin -t obj-intel64/faultinjection.so -fi_activation activation.log -fioption all -fj_instance $pos -- "$testprog" > output.inject.txt
+timeout: the monitored command dumped core
+fj.sh: line 62: 1113998 Segmentation fault      timeout 120s ../../../pin -t obj-intel64/faultinjection.so -fi_activation activation.log -fioption all -fj_instance $pos -- "$testprog" > output.inject.txt
+timeout: the monitored command dumped core
+fj.sh: line 62: 1116255 Segmentation fault      timeout 120s ../../../pin -t obj-intel64/faultinjection.so -fi_activation activation.log -fioption all -fj_instance $pos -- "$testprog" > output.inject.txt
+timeout: the monitored command dumped core
+fj.sh: line 62: 1120331 Segmentation fault      timeout 120s ../../../pin -t obj-intel64/faultinjection.so -fi_activation activation.log -fioption all -fj_instance $pos -- "$testprog" > output.inject.txt
+timeout: the monitored command dumped core
+fj.sh: line 62: 1134398 Segmentation fault      timeout 120s ../../../pin -t obj-intel64/faultinjection.so -fi_activation activation.log -fioption all -fj_instance $pos -- "$testprog" > output.inject.txt
+timeout: the monitored command dumped core
+fj.sh: line 62: 1145440 Segmentation fault      timeout 120s ../../../pin -t obj-intel64/faultinjection.so -fi_activation activation.log -fioption all -fj_instance $pos -- "$testprog" > output.inject.txt
+timeout: the monitored command dumped core
+timeout: the monitored command dumped core
+fj.sh: line 62: 1152685 Segmentation fault      timeout 120s ../../../pin -t obj-intel64/faultinjection.so -fi_activation activation.log -fioption all -fj_instance $pos -- "$testprog" > output.inject.txt
+timeout: the monitored command dumped core
+fj.sh: line 62: 1154132 Segmentation fault      timeout 120s ../../../pin -t obj-intel64/faultinjection.so -fi_activation activation.log -fioption all -fj_instance $pos -- "$testprog" > output.inject.txt
+timeout: the monitored command dumped core
+fj.sh: line 62: 1161771 Segmentation fault      timeout 120s ../../../pin -t obj-intel64/faultinjection.so -fi_activation activation.log -fioption all -fj_instance $pos -- "$testprog" > output.inject.txt
+timeout: the monitored command dumped core
+fj.sh: line 62: 1162837 Segmentation fault      timeout 120s ../../../pin -t obj-intel64/faultinjection.so -fi_activation activation.log -fioption all -fj_instance $pos -- "$testprog" > output.inject.txt
+timeout: the monitored command dumped core
+fj.sh: line 62: 1179153 Segmentation fault      timeout 120s ../../../pin -t obj-intel64/faultinjection.so -fi_activation activation.log -fioption all -fj_instance $pos -- "$testprog" > output.inject.txt
+timeout: the monitored command dumped core
+fj.sh: line 62: 1201848 Segmentation fault      timeout 120s ../../../pin -t obj-intel64/faultinjection.so -fi_activation activation.log -fioption all -fj_instance $pos -- "$testprog" > output.inject.txt
+timeout: the monitored command dumped core
+fj.sh: line 62: 1202506 Segmentation fault      timeout 120s ../../../pin -t obj-intel64/faultinjection.so -fi_activation activation.log -fioption all -fj_instance $pos -- "$testprog" > output.inject.txt
+timeout: the monitored command dumped core
+fj.sh: line 62: 1205669 Segmentation fault      timeout 120s ../../../pin -t obj-intel64/faultinjection.so -fi_activation activation.log -fioption all -fj_instance $pos -- "$testprog" > output.inject.txt
+timeout: the monitored command dumped core
+fj.sh: line 62: 1210747 Segmentation fault      timeout 120s ../../../pin -t obj-intel64/faultinjection.so -fi_activation activation.log -fioption all -fj_instance $pos -- "$testprog" > output.inject.txt
+timeout: the monitored command dumped core
+fj.sh: line 62: 1216017 Segmentation fault      timeout 120s ../../../pin -t obj-intel64/faultinjection.so -fi_activation activation.log -fioption all -fj_instance $pos -- "$testprog" > output.inject.txt
+timeout: the monitored command dumped core
+fj.sh: line 62: 1219080 Segmentation fault      timeout 120s ../../../pin -t obj-intel64/faultinjection.so -fi_activation activation.log -fioption all -fj_instance $pos -- "$testprog" > output.inject.txt
+timeout: the monitored command dumped core
+fj.sh: line 62: 1230355 Segmentation fault      timeout 120s ../../../pin -t obj-intel64/faultinjection.so -fi_activation activation.log -fioption all -fj_instance $pos -- "$testprog" > output.inject.txt
+timeout: the monitored command dumped core
+fj.sh: line 62: 1231518 Bus error               timeout 120s ../../../pin -t obj-intel64/faultinjection.so -fi_activation activation.log -fioption all -fj_instance $pos -- "$testprog" > output.inject.txt
+timeout: the monitored command dumped core
+fj.sh: line 62: 1237883 Segmentation fault      timeout 120s ../../../pin -t obj-intel64/faultinjection.so -fi_activation activation.log -fioption all -fj_instance $pos -- "$testprog" > output.inject.txt
+timeout: the monitored command dumped core
+fj.sh: line 62: 1244532 Segmentation fault      timeout 120s ../../../pin -t obj-intel64/faultinjection.so -fi_activation activation.log -fioption all -fj_instance $pos -- "$testprog" > output.inject.txt
+timeout: the monitored command dumped core
+fj.sh: line 62: 1274946 Segmentation fault      timeout 120s ../../../pin -t obj-intel64/faultinjection.so -fi_activation activation.log -fioption all -fj_instance $pos -- "$testprog" > output.inject.txt
+timeout: the monitored command dumped core
+fj.sh: line 62: 1278416 Segmentation fault      timeout 120s ../../../pin -t obj-intel64/faultinjection.so -fi_activation activation.log -fioption all -fj_instance $pos -- "$testprog" > output.inject.txt
+timeout: the monitored command dumped core
+fj.sh: line 62: 1284771 Bus error               timeout 120s ../../../pin -t obj-intel64/faultinjection.so -fi_activation activation.log -fioption all -fj_instance $pos -- "$testprog" > output.inject.txt
+timeout: the monitored command dumped core
+fj.sh: line 62: 1286052 Segmentation fault      timeout 120s ../../../pin -t obj-intel64/faultinjection.so -fi_activation activation.log -fioption all -fj_instance $pos -- "$testprog" > output.inject.txt
+timeout: the monitored command dumped core
+fj.sh: line 62: 1290984 Segmentation fault      timeout 120s ../../../pin -t obj-intel64/faultinjection.so -fi_activation activation.log -fioption all -fj_instance $pos -- "$testprog" > output.inject.txt
+timeout: the monitored command dumped core
+fj.sh: line 62: 1301613 Segmentation fault      timeout 120s ../../../pin -t obj-intel64/faultinjection.so -fi_activation activation.log -fioption all -fj_instance $pos -- "$testprog" > output.inject.txt
+timeout: the monitored command dumped core
+fj.sh: line 62: 1308947 Segmentation fault      timeout 120s ../../../pin -t obj-intel64/faultinjection.so -fi_activation activation.log -fioption all -fj_instance $pos -- "$testprog" > output.inject.txt
+timeout: the monitored command dumped core
+fj.sh: line 62: 1325904 Segmentation fault      timeout 120s ../../../pin -t obj-intel64/faultinjection.so -fi_activation activation.log -fioption all -fj_instance $pos -- "$testprog" > output.inject.txt
+timeout: the monitored command dumped core
+fj.sh: line 62: 1327954 Bus error               timeout 120s ../../../pin -t obj-intel64/faultinjection.so -fi_activation activation.log -fioption all -fj_instance $pos -- "$testprog" > output.inject.txt
+timeout: the monitored command dumped core
+fj.sh: line 62: 1328224 Bus error               timeout 120s ../../../pin -t obj-intel64/faultinjection.so -fi_activation activation.log -fioption all -fj_instance $pos -- "$testprog" > output.inject.txt
+timeout: the monitored command dumped core
+fj.sh: line 62: 1333033 Segmentation fault      timeout 120s ../../../pin -t obj-intel64/faultinjection.so -fi_activation activation.log -fioption all -fj_instance $pos -- "$testprog" > output.inject.txt
+timeout: the monitored command dumped core
+fj.sh: line 62: 1337538 Segmentation fault      timeout 120s ../../../pin -t obj-intel64/faultinjection.so -fi_activation activation.log -fioption all -fj_instance $pos -- "$testprog" > output.inject.txt
+timeout: the monitored command dumped core
+fj.sh: line 62: 1338326 Segmentation fault      timeout 120s ../../../pin -t obj-intel64/faultinjection.so -fi_activation activation.log -fioption all -fj_instance $pos -- "$testprog" > output.inject.txt
+*** stack smashing detected ***: terminated
+timeout: the monitored command dumped core
+fj.sh: line 62: 1338644 Aborted                 timeout 120s ../../../pin -t obj-intel64/faultinjection.so -fi_activation activation.log -fioption all -fj_instance $pos -- "$testprog" > output.inject.txt
+timeout: the monitored command dumped core
+fj.sh: line 62: 1339570 Segmentation fault      timeout 120s ../../../pin -t obj-intel64/faultinjection.so -fi_activation activation.log -fioption all -fj_instance $pos -- "$testprog" > output.inject.txt
+timeout: the monitored command dumped core
+fj.sh: line 62: 1344439 Segmentation fault      timeout 120s ../../../pin -t obj-intel64/faultinjection.so -fi_activation activation.log -fioption all -fj_instance $pos -- "$testprog" > output.inject.txt
+timeout: the monitored command dumped core
+fj.sh: line 62: 1347834 Segmentation fault      timeout 120s ../../../pin -t obj-intel64/faultinjection.so -fi_activation activation.log -fioption all -fj_instance $pos -- "$testprog" > output.inject.txt
+timeout: the monitored command dumped core
+fj.sh: line 62: 1348510 Segmentation fault      timeout 120s ../../../pin -t obj-intel64/faultinjection.so -fi_activation activation.log -fioption all -fj_instance $pos -- "$testprog" > output.inject.txt
+timeout: the monitored command dumped core
+fj.sh: line 62: 1349612 Segmentation fault      timeout 120s ../../../pin -t obj-intel64/faultinjection.so -fi_activation activation.log -fioption all -fj_instance $pos -- "$testprog" > output.inject.txt
+*** stack smashing detected ***: terminated
+timeout: the monitored command dumped core
+fj.sh: line 62: 1352881 Aborted                 timeout 120s ../../../pin -t obj-intel64/faultinjection.so -fi_activation activation.log -fioption all -fj_instance $pos -- "$testprog" > output.inject.txt
+timeout: the monitored command dumped core
+fj.sh: line 62: 1353289 Segmentation fault      timeout 120s ../../../pin -t obj-intel64/faultinjection.so -fi_activation activation.log -fioption all -fj_instance $pos -- "$testprog" > output.inject.txt
+timeout: the monitored command dumped core
+fj.sh: line 62: 1354491 Segmentation fault      timeout 120s ../../../pin -t obj-intel64/faultinjection.so -fi_activation activation.log -fioption all -fj_instance $pos -- "$testprog" > output.inject.txt
+timeout: the monitored command dumped core
+fj.sh: line 62: 1356265 Segmentation fault      timeout 120s ../../../pin -t obj-intel64/faultinjection.so -fi_activation activation.log -fioption all -fj_instance $pos -- "$testprog" > output.inject.txt
+timeout: the monitored command dumped core
+fj.sh: line 62: 1360059 Bus error               timeout 120s ../../../pin -t obj-intel64/faultinjection.so -fi_activation activation.log -fioption all -fj_instance $pos -- "$testprog" > output.inject.txt
+timeout: the monitored command dumped core
+fj.sh: line 62: 1364703 Segmentation fault      timeout 120s ../../../pin -t obj-intel64/faultinjection.so -fi_activation activation.log -fioption all -fj_instance $pos -- "$testprog" > output.inject.txt
+timeout: the monitored command dumped core
+fj.sh: line 62: 1365901 Segmentation fault      timeout 120s ../../../pin -t obj-intel64/faultinjection.so -fi_activation activation.log -fioption all -fj_instance $pos -- "$testprog" > output.inject.txt
+timeout: the monitored command dumped core
+fj.sh: line 62: 1367702 Segmentation fault      timeout 120s ../../../pin -t obj-intel64/faultinjection.so -fi_activation activation.log -fioption all -fj_instance $pos -- "$testprog" > output.inject.txt
+timeout: the monitored command dumped core
+fj.sh: line 62: 1376638 Segmentation fault      timeout 120s ../../../pin -t obj-intel64/faultinjection.so -fi_activation activation.log -fioption all -fj_instance $pos -- "$testprog" > output.inject.txt
+timeout: the monitored command dumped core
+fj.sh: line 62: 1377025 Segmentation fault      timeout 120s ../../../pin -t obj-intel64/faultinjection.so -fi_activation activation.log -fioption all -fj_instance $pos -- "$testprog" > output.inject.txt
+timeout: the monitored command dumped core
+fj.sh: line 62: 1378260 Segmentation fault      timeout 120s ../../../pin -t obj-intel64/faultinjection.so -fi_activation activation.log -fioption all -fj_instance $pos -- "$testprog" > output.inject.txt
+timeout: the monitored command dumped core
+fj.sh: line 62: 1380805 Segmentation fault      timeout 120s ../../../pin -t obj-intel64/faultinjection.so -fi_activation activation.log -fioption all -fj_instance $pos -- "$testprog" > output.inject.txt
+timeout: the monitored command dumped core
+fj.sh: line 62: 1381278 Segmentation fault      timeout 120s ../../../pin -t obj-intel64/faultinjection.so -fi_activation activation.log -fioption all -fj_instance $pos -- "$testprog" > output.inject.txt
+timeout: the monitored command dumped core
+fj.sh: line 62: 1381984 Segmentation fault      timeout 120s ../../../pin -t obj-intel64/faultinjection.so -fi_activation activation.log -fioption all -fj_instance $pos -- "$testprog" > output.inject.txt
+timeout: the monitored command dumped core
+fj.sh: line 62: 1386354 Segmentation fault      timeout 120s ../../../pin -t obj-intel64/faultinjection.so -fi_activation activation.log -fioption all -fj_instance $pos -- "$testprog" > output.inject.txt
+timeout: the monitored command dumped core
+fj.sh: line 62: 1387079 Segmentation fault      timeout 120s ../../../pin -t obj-intel64/faultinjection.so -fi_activation activation.log -fioption all -fj_instance $pos -- "$testprog" > output.inject.txt
+timeout: the monitored command dumped core
+fj.sh: line 62: 1387448 Floating point exceptiontimeout 120s ../../../pin -t obj-intel64/faultinjection.so -fi_activation activation.log -fioption all -fj_instance $pos -- "$testprog" > output.inject.txt
+timeout: the monitored command dumped core
+fj.sh: line 62: 1388034 Segmentation fault      timeout 120s ../../../pin -t obj-intel64/faultinjection.so -fi_activation activation.log -fioption all -fj_instance $pos -- "$testprog" > output.inject.txt
+timeout: the monitored command dumped core
+fj.sh: line 62: 1394460 Segmentation fault      timeout 120s ../../../pin -t obj-intel64/faultinjection.so -fi_activation activation.log -fioption all -fj_instance $pos -- "$testprog" > output.inject.txt
+timeout: the monitored command dumped core
+fj.sh: line 62: 1395633 Bus error               timeout 120s ../../../pin -t obj-intel64/faultinjection.so -fi_activation activation.log -fioption all -fj_instance $pos -- "$testprog" > output.inject.txt
+timeout: the monitored command dumped core
+fj.sh: line 62: 1397462 Segmentation fault      timeout 120s ../../../pin -t obj-intel64/faultinjection.so -fi_activation activation.log -fioption all -fj_instance $pos -- "$testprog" > output.inject.txt
+timeout: the monitored command dumped core
+fj.sh: line 62: 1397891 Segmentation fault      timeout 120s ../../../pin -t obj-intel64/faultinjection.so -fi_activation activation.log -fioption all -fj_instance $pos -- "$testprog" > output.inject.txt
+timeout: the monitored command dumped core
+fj.sh: line 62: 1399218 Segmentation fault      timeout 120s ../../../pin -t obj-intel64/faultinjection.so -fi_activation activation.log -fioption all -fj_instance $pos -- "$testprog" > output.inject.txt
+timeout: the monitored command dumped core
+fj.sh: line 62: 1400516 Segmentation fault      timeout 120s ../../../pin -t obj-intel64/faultinjection.so -fi_activation activation.log -fioption all -fj_instance $pos -- "$testprog" > output.inject.txt
+timeout: the monitored command dumped core
+fj.sh: line 62: 1402651 Segmentation fault      timeout 120s ../../../pin -t obj-intel64/faultinjection.so -fi_activation activation.log -fioption all -fj_instance $pos -- "$testprog" > output.inject.txt
+timeout: the monitored command dumped core
+fj.sh: line 62: 1402841 Segmentation fault      timeout 120s ../../../pin -t obj-intel64/faultinjection.so -fi_activation activation.log -fioption all -fj_instance $pos -- "$testprog" > output.inject.txt
+timeout: the monitored command dumped core
+fj.sh: line 62: 1405074 Bus error               timeout 120s ../../../pin -t obj-intel64/faultinjection.so -fi_activation activation.log -fioption all -fj_instance $pos -- "$testprog" > output.inject.txt
+timeout: the monitored command dumped core
+fj.sh: line 62: 1410704 Segmentation fault      timeout 120s ../../../pin -t obj-intel64/faultinjection.so -fi_activation activation.log -fioption all -fj_instance $pos -- "$testprog" > output.inject.txt
+timeout: the monitored command dumped core
+fj.sh: line 62: 1411998 Segmentation fault      timeout 120s ../../../pin -t obj-intel64/faultinjection.so -fi_activation activation.log -fioption all -fj_instance $pos -- "$testprog" > output.inject.txt
+timeout: the monitored command dumped core
+fj.sh: line 62: 1414849 Segmentation fault      timeout 120s ../../../pin -t obj-intel64/faultinjection.so -fi_activation activation.log -fioption all -fj_instance $pos -- "$testprog" > output.inject.txt
+timeout: the monitored command dumped core
+fj.sh: line 62: 1420283 Segmentation fault      timeout 120s ../../../pin -t obj-intel64/faultinjection.so -fi_activation activation.log -fioption all -fj_instance $pos -- "$testprog" > output.inject.txt
+timeout: the monitored command dumped core
+fj.sh: line 62: 1420691 Segmentation fault      timeout 120s ../../../pin -t obj-intel64/faultinjection.so -fi_activation activation.log -fioption all -fj_instance $pos -- "$testprog" > output.inject.txt
+timeout: the monitored command dumped core
+fj.sh: line 62: 1421391 Segmentation fault      timeout 120s ../../../pin -t obj-intel64/faultinjection.so -fi_activation activation.log -fioption all -fj_instance $pos -- "$testprog" > output.inject.txt
+timeout: the monitored command dumped core
+fj.sh: line 62: 1424498 Segmentation fault      timeout 120s ../../../pin -t obj-intel64/faultinjection.so -fi_activation activation.log -fioption all -fj_instance $pos -- "$testprog" > output.inject.txt
+timeout: the monitored command dumped core
+fj.sh: line 62: 1429249 Segmentation fault      timeout 120s ../../../pin -t obj-intel64/faultinjection.so -fi_activation activation.log -fioption all -fj_instance $pos -- "$testprog" > output.inject.txt
+timeout: the monitored command dumped core
+fj.sh: line 62: 1430014 Segmentation fault      timeout 120s ../../../pin -t obj-intel64/faultinjection.so -fi_activation activation.log -fioption all -fj_instance $pos -- "$testprog" > output.inject.txt
+timeout: the monitored command dumped core
+fj.sh: line 62: 1430940 Segmentation fault      timeout 120s ../../../pin -t obj-intel64/faultinjection.so -fi_activation activation.log -fioption all -fj_instance $pos -- "$testprog" > output.inject.txt
+timeout: the monitored command dumped core
+fj.sh: line 62: 1432973 Segmentation fault      timeout 120s ../../../pin -t obj-intel64/faultinjection.so -fi_activation activation.log -fioption all -fj_instance $pos -- "$testprog" > output.inject.txt
+*** stack smashing detected ***: terminated
+timeout: the monitored command dumped core
+fj.sh: line 62: 1434845 Aborted                 timeout 120s ../../../pin -t obj-intel64/faultinjection.so -fi_activation activation.log -fioption all -fj_instance $pos -- "$testprog" > output.inject.txt
+timeout: the monitored command dumped core
+fj.sh: line 62: 1435567 Segmentation fault      timeout 120s ../../../pin -t obj-intel64/faultinjection.so -fi_activation activation.log -fioption all -fj_instance $pos -- "$testprog" > output.inject.txt
+timeout: the monitored command dumped core
+fj.sh: line 62: 1438673 Segmentation fault      timeout 120s ../../../pin -t obj-intel64/faultinjection.so -fi_activation activation.log -fioption all -fj_instance $pos -- "$testprog" > output.inject.txt
+timeout: the monitored command dumped core
+fj.sh: line 62: 1440928 Aborted                 timeout 120s ../../../pin -t obj-intel64/faultinjection.so -fi_activation activation.log -fioption all -fj_instance $pos -- "$testprog" > output.inject.txt
+timeout: the monitored command dumped core
+fj.sh: line 62: 1441622 Segmentation fault      timeout 120s ../../../pin -t obj-intel64/faultinjection.so -fi_activation activation.log -fioption all -fj_instance $pos -- "$testprog" > output.inject.txt
+timeout: the monitored command dumped core
+fj.sh: line 62: 1441949 Bus error               timeout 120s ../../../pin -t obj-intel64/faultinjection.so -fi_activation activation.log -fioption all -fj_instance $pos -- "$testprog" > output.inject.txt
+timeout: the monitored command dumped core
+fj.sh: line 62: 1444678 Segmentation fault      timeout 120s ../../../pin -t obj-intel64/faultinjection.so -fi_activation activation.log -fioption all -fj_instance $pos -- "$testprog" > output.inject.txt
+timeout: the monitored command dumped core
+fj.sh: line 62: 1445901 Segmentation fault      timeout 120s ../../../pin -t obj-intel64/faultinjection.so -fi_activation activation.log -fioption all -fj_instance $pos -- "$testprog" > output.inject.txt
+timeout: the monitored command dumped core
+fj.sh: line 62: 1449118 Segmentation fault      timeout 120s ../../../pin -t obj-intel64/faultinjection.so -fi_activation activation.log -fioption all -fj_instance $pos -- "$testprog" > output.inject.txt
+timeout: the monitored command dumped core
+fj.sh: line 62: 1451915 Segmentation fault      timeout 120s ../../../pin -t obj-intel64/faultinjection.so -fi_activation activation.log -fioption all -fj_instance $pos -- "$testprog" > output.inject.txt
+timeout: the monitored command dumped core
+fj.sh: line 62: 1452261 Segmentation fault      timeout 120s ../../../pin -t obj-intel64/faultinjection.so -fi_activation activation.log -fioption all -fj_instance $pos -- "$testprog" > output.inject.txt
+timeout: the monitored command dumped core
+fj.sh: line 62: 1453271 Bus error               timeout 120s ../../../pin -t obj-intel64/faultinjection.so -fi_activation activation.log -fioption all -fj_instance $pos -- "$testprog" > output.inject.txt
+timeout: the monitored command dumped core
+fj.sh: line 62: 1454889 Segmentation fault      timeout 120s ../../../pin -t obj-intel64/faultinjection.so -fi_activation activation.log -fioption all -fj_instance $pos -- "$testprog" > output.inject.txt
+timeout: the monitored command dumped core
+fj.sh: line 62: 1457385 Segmentation fault      timeout 120s ../../../pin -t obj-intel64/faultinjection.so -fi_activation activation.log -fioption all -fj_instance $pos -- "$testprog" > output.inject.txt
+timeout: the monitored command dumped core
+fj.sh: line 62: 1462937 Floating point exceptiontimeout 120s ../../../pin -t obj-intel64/faultinjection.so -fi_activation activation.log -fioption all -fj_instance $pos -- "$testprog" > output.inject.txt
+timeout: the monitored command dumped core
+fj.sh: line 62: 1465792 Segmentation fault      timeout 120s ../../../pin -t obj-intel64/faultinjection.so -fi_activation activation.log -fioption all -fj_instance $pos -- "$testprog" > output.inject.txt
+timeout: the monitored command dumped core
+fj.sh: line 62: 1467103 Segmentation fault      timeout 120s ../../../pin -t obj-intel64/faultinjection.so -fi_activation activation.log -fioption all -fj_instance $pos -- "$testprog" > output.inject.txt
+timeout: the monitored command dumped core
+fj.sh: line 62: 1469204 Bus error               timeout 120s ../../../pin -t obj-intel64/faultinjection.so -fi_activation activation.log -fioption all -fj_instance $pos -- "$testprog" > output.inject.txt
+timeout: the monitored command dumped core
+fj.sh: line 62: 1474340 Segmentation fault      timeout 120s ../../../pin -t obj-intel64/faultinjection.so -fi_activation activation.log -fioption all -fj_instance $pos -- "$testprog" > output.inject.txt
+timeout: the monitored command dumped core
+fj.sh: line 62: 1474848 Floating point exceptiontimeout 120s ../../../pin -t obj-intel64/faultinjection.so -fi_activation activation.log -fioption all -fj_instance $pos -- "$testprog" > output.inject.txt
+timeout: the monitored command dumped core
+fj.sh: line 62: 1475854 Segmentation fault      timeout 120s ../../../pin -t obj-intel64/faultinjection.so -fi_activation activation.log -fioption all -fj_instance $pos -- "$testprog" > output.inject.txt
+timeout: the monitored command dumped core
+fj.sh: line 62: 1476163 Segmentation fault      timeout 120s ../../../pin -t obj-intel64/faultinjection.so -fi_activation activation.log -fioption all -fj_instance $pos -- "$testprog" > output.inject.txt
+timeout: the monitored command dumped core
+fj.sh: line 62: 1476987 Segmentation fault      timeout 120s ../../../pin -t obj-intel64/faultinjection.so -fi_activation activation.log -fioption all -fj_instance $pos -- "$testprog" > output.inject.txt
+*** stack smashing detected ***: terminated
+timeout: the monitored command dumped core
+fj.sh: line 62: 1477667 Segmentation fault      timeout 120s ../../../pin -t obj-intel64/faultinjection.so -fi_activation activation.log -fioption all -fj_instance $pos -- "$testprog" > output.inject.txt
+timeout: the monitored command dumped core
+fj.sh: line 62: 1481899 Segmentation fault      timeout 120s ../../../pin -t obj-intel64/faultinjection.so -fi_activation activation.log -fioption all -fj_instance $pos -- "$testprog" > output.inject.txt
+timeout: the monitored command dumped core
+fj.sh: line 62: 1483442 Segmentation fault      timeout 120s ../../../pin -t obj-intel64/faultinjection.so -fi_activation activation.log -fioption all -fj_instance $pos -- "$testprog" > output.inject.txt
+timeout: the monitored command dumped core
+fj.sh: line 62: 1484617 Segmentation fault      timeout 120s ../../../pin -t obj-intel64/faultinjection.so -fi_activation activation.log -fioption all -fj_instance $pos -- "$testprog" > output.inject.txt
+timeout: the monitored command dumped core
+fj.sh: line 62: 1484682 Segmentation fault      timeout 120s ../../../pin -t obj-intel64/faultinjection.so -fi_activation activation.log -fioption all -fj_instance $pos -- "$testprog" > output.inject.txt
+timeout: the monitored command dumped core
+fj.sh: line 62: 1485090 Segmentation fault      timeout 120s ../../../pin -t obj-intel64/faultinjection.so -fi_activation activation.log -fioption all -fj_instance $pos -- "$testprog" > output.inject.txt
+timeout: the monitored command dumped core
+fj.sh: line 62: 1487018 Segmentation fault      timeout 120s ../../../pin -t obj-intel64/faultinjection.so -fi_activation activation.log -fioption all -fj_instance $pos -- "$testprog" > output.inject.txt
+timeout: the monitored command dumped core
+fj.sh: line 62: 1487948 Segmentation fault      timeout 120s ../../../pin -t obj-intel64/faultinjection.so -fi_activation activation.log -fioption all -fj_instance $pos -- "$testprog" > output.inject.txt
+*** stack smashing detected ***: terminated
+timeout: the monitored command dumped core
+fj.sh: line 62: 1490938 Aborted                 timeout 120s ../../../pin -t obj-intel64/faultinjection.so -fi_activation activation.log -fioption all -fj_instance $pos -- "$testprog" > output.inject.txt
+timeout: the monitored command dumped core
+fj.sh: line 62: 1493933 Segmentation fault      timeout 120s ../../../pin -t obj-intel64/faultinjection.so -fi_activation activation.log -fioption all -fj_instance $pos -- "$testprog" > output.inject.txt
+*** stack smashing detected ***: terminated
+timeout: the monitored command dumped core
+fj.sh: line 62: 1500200 Aborted                 timeout 120s ../../../pin -t obj-intel64/faultinjection.so -fi_activation activation.log -fioption all -fj_instance $pos -- "$testprog" > output.inject.txt
+timeout: the monitored command dumped core
+fj.sh: line 62: 1500545 Segmentation fault      timeout 120s ../../../pin -t obj-intel64/faultinjection.so -fi_activation activation.log -fioption all -fj_instance $pos -- "$testprog" > output.inject.txt
+timeout: the monitored command dumped core
+fj.sh: line 62: 1501214 Segmentation fault      timeout 120s ../../../pin -t obj-intel64/faultinjection.so -fi_activation activation.log -fioption all -fj_instance $pos -- "$testprog" > output.inject.txt
+timeout: the monitored command dumped core
+fj.sh: line 62: 1504304 Segmentation fault      timeout 120s ../../../pin -t obj-intel64/faultinjection.so -fi_activation activation.log -fioption all -fj_instance $pos -- "$testprog" > output.inject.txt
+timeout: the monitored command dumped core
+fj.sh: line 62: 1507118 Segmentation fault      timeout 120s ../../../pin -t obj-intel64/faultinjection.so -fi_activation activation.log -fioption all -fj_instance $pos -- "$testprog" > output.inject.txt
+timeout: the monitored command dumped core
+fj.sh: line 62: 1507806 Segmentation fault      timeout 120s ../../../pin -t obj-intel64/faultinjection.so -fi_activation activation.log -fioption all -fj_instance $pos -- "$testprog" > output.inject.txt
+timeout: the monitored command dumped core
+fj.sh: line 62: 1507983 Segmentation fault      timeout 120s ../../../pin -t obj-intel64/faultinjection.so -fi_activation activation.log -fioption all -fj_instance $pos -- "$testprog" > output.inject.txt
+timeout: the monitored command dumped core
+fj.sh: line 62: 1510374 Segmentation fault      timeout 120s ../../../pin -t obj-intel64/faultinjection.so -fi_activation activation.log -fioption all -fj_instance $pos -- "$testprog" > output.inject.txt
+*** stack smashing detected ***: terminated
+timeout: the monitored command dumped core
+fj.sh: line 62: 1513485 Aborted                 timeout 120s ../../../pin -t obj-intel64/faultinjection.so -fi_activation activation.log -fioption all -fj_instance $pos -- "$testprog" > output.inject.txt
+timeout: the monitored command dumped core
+fj.sh: line 62: 1514814 Segmentation fault      timeout 120s ../../../pin -t obj-intel64/faultinjection.so -fi_activation activation.log -fioption all -fj_instance $pos -- "$testprog" > output.inject.txt
+timeout: the monitored command dumped core
+fj.sh: line 62: 1515524 Segmentation fault      timeout 120s ../../../pin -t obj-intel64/faultinjection.so -fi_activation activation.log -fioption all -fj_instance $pos -- "$testprog" > output.inject.txt
+timeout: the monitored command dumped core
+fj.sh: line 62: 1518423 Segmentation fault      timeout 120s ../../../pin -t obj-intel64/faultinjection.so -fi_activation activation.log -fioption all -fj_instance $pos -- "$testprog" > output.inject.txt
+timeout: the monitored command dumped core
+fj.sh: line 62: 1522242 Segmentation fault      timeout 120s ../../../pin -t obj-intel64/faultinjection.so -fi_activation activation.log -fioption all -fj_instance $pos -- "$testprog" > output.inject.txt
+timeout: the monitored command dumped core
+fj.sh: line 62: 1522653 Segmentation fault      timeout 120s ../../../pin -t obj-intel64/faultinjection.so -fi_activation activation.log -fioption all -fj_instance $pos -- "$testprog" > output.inject.txt
